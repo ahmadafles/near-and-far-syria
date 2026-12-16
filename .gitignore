@@ -1,0 +1,24 @@
+# secrets
+.env
+# raw and processed data stay out of git (YouTube 30-day rule)
+data/
+*.duckdb
+*.duckdb.wal
+__pycache__/
+00_DATA_البيانات/
+outputs/kw_audit_round2.csv
+
+# comment text, never commit (deleted before 8 Jan 2027)
+outputs/coding/dev300_read.txt
+outputs/coding/dev_top_repeated.txt
+outputs/coding/pilot100_read.txt
+outputs/coding/pilot100_Ahmad*.xlsx
+outputs/coding/gold400_*.xlsx
+outputs/coding/send_coder2/
+outputs/entities/
+outputs/coding/video_topic_100_Ahmad*.xlsx
+outputs/coding/matched_pairs_30_*.xlsx
+outputs/coding/dcheck400_*.xlsx
+
+# codes-only archive (no comment text, pseudonymous author hashes): kept locally, not in git
+archive_codes/

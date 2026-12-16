@@ -1,0 +1,15 @@
+{
+  "_note": "Round 2 CANDIDATE v2, 9 Dec 2026. Fixes after review: تدمر (also the verb 'destroys'), قنيطره (also Kenitra, Morocco), كبتاغون and captagon (Lebanon stories) moved to ambiguous. ISIS / Islamic State / داعش removed (pulled in Iraq and French court stories, not Syria news). Added ردع العدوان, جرمانا, ريف القنيطره from description-only review.",
+  "ar": {
+    "strong_word": ["^كوباني$", "^عفرين$", "^منبج$", "^قرداحه$", "^غوطه$", "^حميميم$", "^بوكمال$", "^تنف$", "^بانياس$", "^جرمانا$"],
+    "strong_phrase": ["عين العرب", "تل ابيض", "الرئيس الشرع", "ماهر الاسد", "اسماء الاسد", "نظام الاسد", "سقوط الاسد", "قوات سوريا الديمقراطيه", "الامن العام السوري", "ردع العدوان", "ريف القنيطره"],
+    "ambiguous_word": ["^تدمر$", "^قنيطره$", "^كبتاغون$", "^كبتاجون$", "^شيباني$", "^علويين$", "^علويون$", "^علويه$", "^دروز$", "^درزي$", "^اكراد$", "^كرد$", "^كردي$", "^جبله$", "^دوما$"],
+    "ambiguous_phrase": ["جبل الشيخ", "راس العين"]
+  },
+  "en": {
+    "strong_word": ["^kobani$", "^afrin$", "^manbij$", "^palmyra$", "^quneitra$", "^hmeimim$", "^khmeimim$", "^jableh$", "^baniyas$", "^qardaha$", "^ghouta$", "^douma$", "^shaibani$", "^alawites?$", "^bashar$", "^jaramana$"],
+    "strong_phrase": ["tal abyad", "ras al[- ]ain"],
+    "ambiguous_word": ["^captagon$", "^druze$", "^kurds$", "^kurdish$", "^hermon$"],
+    "ambiguous_phrase": []
+  }
+}

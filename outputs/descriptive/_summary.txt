@@ -1,0 +1,228 @@
+analysis comments 345,372 | videos 1,779
+
+[D1] topic map, % of specific comments (channel-weighted):
+g1      ar          en      
+g2       A     B     A     B
+var                         
+F1    12.4  14.2  24.7  41.5
+F2     2.6   1.8   5.8   1.3
+F3     4.2   6.3   3.4   2.2
+F4     6.6   2.6   9.0   2.9
+F5     5.8   3.8  13.1  28.3
+F6     3.5   3.2   7.2   0.8
+F7     5.4  10.8   2.6   7.6
+D1     6.0   3.7   3.0   0.9
+D2    13.0   8.4  10.6   7.4
+D3    10.7   9.2   4.9   0.5
+D4     8.3   5.4   1.2   0.8
+D5     1.8   3.5   1.4   1.0
+D6     2.2   4.3   2.9   0.8
+D7     7.3   5.5   7.4  22.3
+G1    28.8  28.3  23.3  16.6
+G2     4.8   8.4   2.4   2.7
+G3     4.5   5.8   4.7   1.0
+G4     2.8   2.8   5.0   2.3
+anyF  31.6  35.4  50.4  67.6
+anyD  45.1  36.2  29.6  32.0
+
+[D2] tone, % of specific + emotional comments:
+g1     ar          en      
+g2      A     B     A     B
+var                        
+T1   11.3   6.5   8.9   5.9
+T2    7.2   3.0   7.6   3.0
+T3    7.6   6.3  13.2   7.6
+T4   47.5  52.2  42.9  60.8
+T5    3.9   5.1   3.9   4.5
+T6    9.4   8.2  16.6  14.9
+T7    0.0   0.0   0.0   0.0
+T8    6.9  14.1   3.6   1.3
+T9    6.1   4.6   3.3   2.0
+
+[alert] G4 'other' share by cell: [['ar', 'A', 2.8], ['ar', 'B', 2.8], ['en', 'A', 5.0], ['en', 'B', 2.3]] -> alert if > 10%
+
+cells: channels counted / comments: [['ar', 'A', 7, 202487], ['ar', 'B', 5, 10041], ['en', 'A', 6, 70950], ['en', 'B', 1, 791]]
+
+[D3] video topics (counts):
+ lang     ar       en   
+period    A   B    A  B
+vtopic                 
+D1       44   5   24  0
+D2       93  23   46  0
+D3      221  18   64  0
+D4      107   4   25  0
+D5       32   2   16  2
+D6       30   9   36  0
+D7       21   0   11  2
+F1       82  18   60  3
+F2       22   0   12  0
+F3       17   9    6  0
+F4       36   1   21  0
+F5       24   4   22  2
+F6       22   0   17  0
+F7       73  21   21  1
+G1      273  13  108  0
+G3       12   1    4  0
+G4       13  10   13  3
+
+[A1] coverage (Syria-qualifying videos, analysis videos, all uploads where the playlist reached period A):
+ channel  syria_A  syria_B  analysis_A  analysis_B  uploads_A  uploads_B  syria_share_A  syria_share_B
+  AJ_ar      633      545         433          82        NaN       9869            NaN            5.5
+  AJ_en      258       27         202           8        NaN       1615            NaN            1.7
+ ARB_ar      684      213         370          24        NaN       8166            NaN            2.6
+ ARB_en      202       19          14           1        NaN       1609            NaN            1.2
+ BBC_ar      134       27          77           5      294.0        436           45.6            6.2
+ BBC_en       42        2          37           1      292.0        621           14.4            0.3
+  DW_ar      100       27          58          14      165.0        325           60.6            8.3
+  DW_en      125        2          84           1      448.0        639           27.9            0.3
+  EN_ar       63        5           5           0      302.0        299           20.9            1.7
+  EN_en       47        2           3           0      490.0       1415            9.6            0.1
+ F24_ar      251       29          40           2        NaN       1079            NaN            2.7
+ F24_en      197       12          71           0        NaN       1141            NaN            1.1
+ TRT_ar      255      111         139          11        NaN       1709            NaN            6.5
+ TRT_en      157       21          95           2      559.0        876           28.1            2.4
+  ar: Syria videos A 2120 -> B 957 (55% drop); analysis 1122 -> 138
+  en: Syria videos A 1028 -> B 85 (92% drop); analysis 506 -> 13
+
+[A2] Arabic videos per week: {'anniv_week': 89, 'fall_week': 504} comments: {'anniv_week': 8535, 'fall_week': 130780}
+g1    anniv_week  fall_week
+var                        
+D1           2.8        2.7
+D2           9.7       10.0
+D3           8.2       15.2
+D4           6.9        2.5
+D5           3.3        1.1
+D6           1.7        3.1
+D7           5.5        5.5
+F1          18.5       16.1
+F2           3.4        3.1
+F3          11.0        4.4
+F4           2.4        6.0
+F5           6.1        5.9
+F6           0.3        3.0
+F7          13.7        4.3
+G1          27.9       37.2
+G2           5.0        5.6
+G3           5.4        3.9
+G4           2.1        2.4
+T1           7.8       14.8
+T2           3.1        7.3
+T3           4.0        8.7
+T4          53.7       44.4
+T5           6.3        4.4
+T6           7.6        8.8
+T7           0.0        0.0
+T8          12.4        8.6
+T9           5.3        3.1
+anyD        35.2       37.3
+anyF        44.6       32.7
+  channels counted: [['anniv_week', 4, 6807], ['fall_week', 6, 102218]]
+  video topics per week: {'anniv_week': {'D1': 3, 'D2': 19, 'D3': 5, 'D4': 1, 'D5': 1, 'D6': 2, 'D7': 0, 'F1': 14, 'F2': 0, 'F3': 8, 'F4': 0, 'F5': 4, 'F7': 18, 'G1': 8, 'G3': 1, 'G4': 5}, 'fall_week': {'D1': 3, 'D2': 36, 'D3': 121, 'D4': 25, 'D5': 4, 'D6': 17, 'D7': 2, 'F1': 52, 'F2': 7, 'F3': 7, 'F4': 11, 'F5': 9, 'F7': 6, 'G1': 198, 'G3': 5, 'G4': 1}}
+
+[A3] period A: % of specific comments that mention the video's own topic (stay), and top other topics
+  ar D1 videos=44 stay=27.7% | then [('D2', 28.7), ('G1', 21.1), ('D7', 8.3)]
+  ar D2 videos=93 stay=37.7% | then [('G1', 29.3), ('F1', 10.0), ('G3', 9.0)]
+  ar D3 videos=221 stay=55.3% | then [('G1', 28.1), ('F1', 6.3), ('D4', 3.2)]
+  ar D4 videos=107 stay=24.6% | then [('G1', 20.0), ('D2', 19.7), ('D7', 11.8)]
+  ar D5 videos=32 stay=23.8% | then [('G1', 35.0), ('D2', 10.0), ('F1', 9.9)]
+  ar D6 videos=30 stay=30.3% | then [('G1', 22.8), ('G2', 21.9), ('F4', 14.3)]
+  ar D7 videos=21 stay=21.7% | then [('D2', 28.7), ('G1', 17.4), ('G3', 10.4)]
+  ar F1 videos=82 stay=75.7% | then [('G1', 16.7), ('D2', 8.4), ('F4', 7.6)]
+  ar F2 videos=22 stay=62.8% | then [('G1', 21.4), ('F5', 16.5), ('F1', 12.1)]
+  ar F3 videos=17 stay=70.9% | then [('G1', 19.5), ('F1', 9.7), ('F7', 7.7)]
+  ar F4 videos=36 stay=64.8% | then [('D2', 14.2), ('F1', 11.4), ('G1', 10.9)]
+  ar F5 videos=24 stay=47.5% | then [('G1', 24.7), ('D2', 16.2), ('F1', 16.1)]
+  ar F6 videos=22 stay=47.9% | then [('G1', 15.6), ('D2', 15.4), ('F5', 12.0)]
+  ar F7 videos=73 stay=35.0% | then [('G1', 22.2), ('G2', 13.9), ('D2', 10.7)]
+  ar G1 videos=273 stay=64.2% | then [('F1', 9.0), ('D2', 6.7), ('G2', 4.8)]
+  ar G3 videos=12 stay=41.8% | then [('G1', 23.7), ('D3', 8.4), ('G2', 7.0)]
+  ar G4 videos=13 stay=10.0% | then [('G1', 40.2), ('D2', 11.4), ('G2', 10.0)]
+  en D1 videos=24 stay=24.0% | then [('D2', 19.0), ('G1', 18.4), ('D7', 10.8)]
+  en D2 videos=46 stay=34.5% | then [('G1', 21.8), ('F1', 15.2), ('F5', 14.2)]
+  en D3 videos=64 stay=29.5% | then [('G1', 28.8), ('F1', 15.5), ('F5', 9.4)]
+  en D4 videos=25 stay=8.7% | then [('D2', 20.6), ('G1', 17.6), ('F1', 16.9)]
+  en D5 videos=16 stay=12.8% | then [('G1', 21.5), ('F1', 18.9), ('F5', 15.1)]
+  en D6 videos=36 stay=32.9% | then [('F6', 21.3), ('G1', 12.6), ('F4', 10.3)]
+  en D7 videos=11 stay=29.0% | then [('D2', 23.0), ('F5', 14.9), ('G1', 14.7)]
+  en F1 videos=60 stay=79.0% | then [('F5', 12.1), ('F4', 7.5), ('G1', 5.6)]
+  en F2 videos=12 stay=62.6% | then [('F5', 22.2), ('G1', 14.2), ('F1', 13.3)]
+  en F3 videos=6 stay=66.3% | then [('F1', 18.3), ('F2', 16.7), ('F5', 15.5)]
+  en F4 videos=21 stay=58.2% | then [('F1', 20.8), ('F5', 19.1), ('D2', 11.8)]
+  en F5 videos=22 stay=61.7% | then [('F1', 21.4), ('G1', 12.6), ('F4', 8.3)]
+  en F6 videos=17 stay=49.4% | then [('F5', 17.2), ('G1', 12.6), ('D2', 11.3)]
+  en F7 videos=21 stay=11.5% | then [('F5', 20.3), ('F1', 18.7), ('G1', 18.5)]
+  en G1 videos=108 stay=45.6% | then [('F1', 15.1), ('F5', 11.6), ('F2', 8.7)]
+  en G4 videos=13 stay=13.4% | then [('G1', 35.6), ('F1', 16.0), ('F5', 9.1)]
+
+[A4] like index (share of likes / share of comments, >1 = rewarded), specific+emotional comments:
+lang      ar          en      
+period     A     B     A     B
+var                           
+D1      0.72  0.74  0.95  1.02
+D2      1.44  1.12  0.98  0.53
+D3      1.44  1.37  2.05   NaN
+D4      0.76  0.68  0.91   NaN
+D5      0.88  0.74  1.01  1.50
+D6      1.60  1.75  1.82  0.77
+D7      0.67  0.65  0.46  0.91
+F1      0.43  0.78  0.74  1.13
+F2      0.46  0.98  0.87  0.82
+F3      0.46  0.84  0.83  0.68
+F4      0.50  0.50  0.98  0.41
+F5      0.38  0.64  0.53  0.74
+F6      0.81  1.06  0.87  1.09
+F7      1.05  0.98  0.62  1.37
+G1      0.97  0.99  1.24  0.74
+G2      1.66  2.03  1.30  2.21
+G3      0.94  0.55  0.70   NaN
+G4      2.39  1.38  0.77  1.33
+T1      1.13  1.30  0.95  0.56
+T2      1.86  1.74  1.83  1.77
+T3      0.49  0.83  0.79  1.36
+T4      0.64  0.84  0.76  0.90
+T5      0.40  0.68  1.07  0.38
+T6      0.84  0.85  1.26  1.23
+T7      2.00   NaN  0.52   NaN
+T8      1.53  1.21  1.94  2.07
+T9      2.27  1.99  1.49  0.87
+  zero-like comments %: {('ar', 'A'): 68.9, ('ar', 'B'): 48.6, ('en', 'A'): 57.8, ('en', 'B'): 47.8}
+
+[A5] Arabic returners: 1,836 people, 9,959 comments
+ var  people  returners_A  returners_B  change   lo   hi  others_A  others_B
+  T1    1719          9.7         10.0     0.3 -1.4  1.9      11.4       6.3
+  T3    1719          4.6          4.8     0.1 -1.0  1.3       7.7       6.8
+  T4    1719         51.9         51.9    -0.1 -2.8  2.6      47.3      51.3
+  T2    1719          6.8          4.0    -2.8 -4.1 -1.6       7.3       3.0
+anyD    1437         41.9         35.8    -6.2 -8.9 -3.2      45.0      36.0
+  D4    1437          7.4          5.5    -1.9 -3.3 -0.6       8.3       5.4
+  D5    1437          1.8          4.9     3.1  1.9  4.2       1.8       3.2
+anyF    1437         30.1         36.3     6.2  3.3  8.7      31.5      35.6
+  G1    1437         35.0         29.2    -5.8 -9.0 -2.8      28.8      27.7
+
+[A6] foreign actors, % of specific comments (rank):
+g1         ar                  en          
+g2          A         B         A         B
+var                                        
+F1   12.4 (1)  14.2 (1)  24.7 (1)  41.5 (1)
+F2    2.6 (7)   1.8 (7)   5.8 (5)   1.3 (6)
+F3    4.2 (5)   6.3 (3)   3.4 (6)   2.2 (5)
+F4    6.6 (2)   2.6 (6)   9.0 (3)   2.9 (4)
+F5    5.8 (3)   3.8 (4)  13.1 (2)  28.3 (2)
+F6    3.5 (6)   3.2 (5)   7.2 (4)   0.8 (7)
+F7    5.4 (4)  10.8 (2)   2.6 (7)   7.6 (3)
+
+[A2b] Arabic weeks, video-equal, raw and re-weighted to a common video-topic mix (anniv - fall):
+ var  fall_raw  anniv_raw  fall_std  anniv_std  diff_std   lo   hi        kept_types
+  T1      19.0       11.2      15.9       13.9      -2.0 -6.3  2.2 D2+D3+F1+F3+F7+G1
+  T2       6.9        3.6       6.8        4.3      -2.5 -3.7 -1.2 D2+D3+F1+F3+F7+G1
+  T3       6.5        4.4       7.2        5.2      -2.0 -4.0 -0.0 D2+D3+F1+F3+F7+G1
+  T4      42.7       49.9      46.0       47.0       1.0 -4.7  7.1 D2+D3+F1+F3+F7+G1
+  T8       9.5        8.1       7.3        9.6       2.3 -0.6  5.0 D2+D3+F1+F3+F7+G1
+anyF      31.3       42.7      38.9       35.0      -3.9 -8.6  1.0 D2+D3+F1+F3+F7+G1
+anyD      35.7       32.7      33.7       34.5       0.8 -5.4  6.9 D2+D3+F1+F3+F7+G1
+  F3       4.2        9.9       7.3        8.0       0.7 -1.0  2.8 D2+D3+F1+F3+F7+G1
+  F7       3.4       13.5       5.3        9.4       4.1  1.4  7.2 D2+D3+F1+F3+F7+G1
+  D3      16.8        5.0      12.1        9.1      -3.0 -7.2  0.9 D2+D3+F1+F3+F7+G1
+  D4       3.4        5.2       3.2        4.5       1.2 -0.0  2.7 D2+D3+F1+F3+F7+G1
+  D5       1.0        3.9       1.1        3.6       2.5  1.1  4.4 D2+D3+F1+F3+F7+G1
+  G1      40.1       32.1      34.5       37.1       2.6 -1.2  6.5 D2+D3+F1+F3+F7+G1

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Comment Coding Guide</title>
+<style>
+@page { size: A4; margin: 9mm 11mm; }
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Tahoma, sans-serif; font-size: 9.3pt; line-height: 1.32; color: #1d2430; margin: 0; }
+h1 { font-size: 18pt; margin: 0 0 2mm; color: #12355b; }
+h2 { font-size: 12.5pt; margin: 3mm 0 1.2mm; color: #12355b; border-bottom: 2px solid #12355b; padding-bottom: 1mm; }
+h3 { font-size: 11pt; margin: 2.5mm 0 1mm; color: #12355b; }
+p { margin: 1.5mm 0; }
+.sub { color: #5a6578; margin-bottom: 1mm; }
+.box { border: 1px solid #c9d3e0; border-radius: 6px; padding: 2mm 4mm; margin: 2mm 0; background: #f6f8fb; }
+.gold { background: #fff8e6; border-color: #e8c66a; }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 2mm 0; }
+.steps li { counter-increment: s; margin: 1.2mm 0; padding-left: 9mm; position: relative; }
+.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: #12355b; color: #fff; text-align: center; line-height: 6.5mm; font-weight: 700; font-size: 9.5pt; }
+table { width: 100%; border-collapse: collapse; margin: 1.2mm 0; font-size: 8.6pt; }
+th, td { border: 1px solid #c9d3e0; padding: 0.7mm 1.6mm; vertical-align: top; text-align: left; }
+th { background: #12355b; color: #fff; font-weight: 600; }
+tr.grp td { background: #e6edf6; font-weight: 700; color: #12355b; }
+td.code { white-space: nowrap; font-weight: 700; width: 38mm; }
+.ex { color: #3b4a60; }
+.ar { font-family: "Segoe UI", Tahoma, sans-serif; }
+.warn { color: #9a3412; }
+.pb { page-break-before: always; }
+.flow td { font-size: 8.8pt; }
+.flow td:first-child { width: 46%; }
+ul { margin: 1mm 0; padding-left: 5mm; }
+li { margin: 0.8mm 0; }
+.small { font-size: 9pt; color: #5a6578; }
+.topics td, .topics th { font-size: 8.2pt; padding: 0.6mm 1.5mm; line-height: 1.28; }
+</style>
+</head>
+<body>
+
+<h1>Comment Coding Guide</h1>
+<p class="sub">YouTube comments on news about Syria · Start on this page</p>
+
+<h2>What is this?</h2>
+<p>We are studying what people write under news videos about Syria on YouTube. You have 400 comments, in Arabic and English. Your task is to read each comment and classify it: what it talks about, and with what feeling.</p>
+<p>Two people code the same comments, each alone, and then we compare. So there is no answer you will be judged on. What matters is that you follow this guide and work on your own.</p>
+
+<h2>How to work</h2>
+<ol class="steps">
+  <li>Open the Excel file and go to the "Coding" tab.</li>
+  <li>In each row, read the video title, then the comment.</li>
+  <li>Fill the cells from left to right by picking from the list that appears when you click a cell.</li>
+  <li>Cells you do not need turn grey, so leave them. A cell that is missing something turns red.</li>
+  <li>Save the file after each session. The whole job takes about 4 to 5 hours, in several sittings.</li>
+</ol>
+
+<h2>Cell 1: Type of comment</h2>
+<p>Ask yourself these questions in order, and stop at the first "yes":</p>
+<table class="flow">
+  <tr><th>Question</th><th>If yes, pick</th><th>Then</th></tr>
+  <tr><td>Is the comment in a language other than Arabic or English?</td><td>Another language</td><td>Done, go to the next one</td></tr>
+  <tr><td>Does it talk about something specific: a person, a country, an event, a decision? Even in two words.<br><span class="ex">"The tyrant has fallen", "Israel is occupying the south", "Where is Maher al-Assad?"</span></td><td>Talks about something specific</td><td>Pick the topic and the feeling</td></tr>
+  <tr><td>Is it only a feeling about what is in the video, without naming anything?<br><span class="ex">"May he rest in peace", "God is enough for us" (<span class="ar">حسبنا الله ونعم الوكيل</span>), "Horrible"</span></td><td>Emotional reaction only</td><td>Pick the feeling only</td></tr>
+  <tr><td>Anything else: only laughter or emojis, praise for the presenter, "subscribe to my channel", a general prayer like "God protect the country", a completely different subject.</td><td>Not related</td><td>Done, go to the next one</td></tr>
+</table>
+
+<div class="box gold">
+<h3>Three rules that settle most doubts</h3>
+<p>1. Take the topic from what the comment says, not from the video title. The title only helps you understand who "they" or "this" refers to.<br>
+<span class="ex">"God free them" under a video about prisons: it names nothing, so it is an emotional reaction only.<br>
+"May God punish those who tortured them in Saydnaya": it names the prisons, so it talks about something specific, topic D3.</span></p>
+<p>2. The topic is not the opinion. Someone who praises Turkey and someone who curses it are both talking about Turkey. Praise or cursing goes in the feeling cell.</p>
+<p>3. A passing mention does not count. A topic counts when the comment says something about it.<br>
+<span class="ex">"Greetings to Syria, Palestine and Lebanon": only a greeting, so it is not related.</span></p>
+</div>
+
+<h2>The other cells in short</h2>
+<ul>
+  <li>Topic 1: required when the comment talks about something specific. See the table on the next page.</li>
+  <li>Topics 2 and 3: optional. Add them only if the comment really talks about more than one topic. Put the main one first.</li>
+  <li>Feeling: one feeling, the strongest. See the table on page 3.</li>
+  <li>Unsure: leave it empty if you are confident. Pick "Unsure" only when you really hesitate between two different options, and write why in the note in a few words.</li>
+  <li>Note: required in two cases only: when you pick "Unsure", or when you pick the topic "G4 Other" (write what it is about).</li>
+</ul>
+<p class="small" style="margin-top:2mm">Before you start: do not open the video, do not search for the comment online, do not use any AI tool, and do not discuss any comment with anyone until we are both done. The examples in this guide are paraphrased.</p>
+
+<h2 class="pb">Topics</h2>
+<p>The letter in each code shows the group: F = a party from outside Syria, D = a domestic Syrian issue, G = general and other.</p>
+<table class="topics">
+  <tr><th>Topic</th><th>When to pick it</th><th>Watch out</th></tr>
+  <tr class="grp"><td colspan="3">F · Parties from outside Syria: pick one when the comment talks about that party's role in Syria</td></tr>
+  <tr><td class="code">F1 Israel</td><td>Strikes, incursions in the south and the Golan, "Israel is behind what is happening". <span class="ex">Example: "Israel bombs and the world is silent"</span></td><td>"Zionists" and "the enemy" usually mean Israel. General religious talk about Jews with no link to Syria: not related. Gaza or Palestine alone: G4.</td></tr>
+  <tr><td class="code">F2 Russia</td><td>Russian bases, its support for the old regime, Assad fleeing to Russia. <span class="ex">Example: "Russia sold out its ally"</span></td><td>"Assad fled to Russia": G1 first, then F2.</td></tr>
+  <tr><td class="code">F3 Iran and allies</td><td>Iran and Hezbollah: support for the regime, leaving Syria. <span class="ex">Example: "Iran is out of Syria for good"</span></td><td>"Majus" and "Safavids" mean Iran. Attacks on "the Shia" inside Syria: D1.</td></tr>
+  <tr><td class="code">F4 Turkey</td><td>Support for factions, the border, its influence on the new rulers. <span class="ex">Example: "Turkey is the biggest winner"</span></td><td>"Refugees in Turkey are going back": D6.</td></tr>
+  <tr><td class="code">F5 USA</td><td>Sanctions and lifting them, US bases, contacts with the new rulers. <span class="ex">Example: "America wants a puppet ruler"</span></td><td>"America and Israel" together: F1 and F5.</td></tr>
+  <tr><td class="code">F6 The West and Europe</td><td>"The West" in general or a European country: deporting refugees, aid. <span class="ex">Example: "Leave us alone, West"</span></td><td>The word "America" by name: F5. Criticising the channel itself: G3.</td></tr>
+  <tr><td class="code">F7 Other countries</td><td>Any other country or organisation and its role in Syria: the Gulf, Egypt, Algeria, Yemen and the Houthis, the UN. Also incidents involving the Syrian army or Syrian officers outside Syria. <span class="ex">Example: "Saudi Arabia was first to reach out to the new government"</span></td><td>If commenters talk about their own country without its role in Syria: G2.</td></tr>
+  <tr class="grp"><td colspan="3">D · Domestic Syrian issues</td></tr>
+  <tr><td class="code">D1 Sects and communities</td><td>Alawites, Druze, Kurds, Christians, Sunnis, coexistence, sectarianism. <span class="ex">Example: "We want a Syria for all its people"</span></td><td>"All Alawites are shabbiha": D1. "Hold the shabbiha to account": D3. A prayer is not D1.</td></tr>
+  <tr><td class="code">D2 New government</td><td>Al-Sharaa, the government and its decisions, the constitution, elections, partition or unity, the factions, the SDF and its future. <span class="ex">Example: "What matters is that no new dictator comes"</span></td><td>Assad and the past: G1. The new ruler and the future: D2.</td></tr>
+  <tr><td class="code">D3 Crimes of the old regime</td><td>Prisons and Saydnaya, the missing, mass graves, torture, chemical weapons, captagon, trials. <span class="ex">Example: "We want to know what happened to the missing"</span></td><td>A specific crime or its victims: D3. A general judgement like "Bashar the criminal": G1.</td></tr>
+  <tr><td class="code">D4 Security inside Syria</td><td>Theft, loose weapons, killings, clashes, bombings, the police, regime remnants. <span class="ex">Example: "Control the weapons first"</span></td><td>Ask: is it about safety on Syria's streets now? If not, it is not D4. Israeli strikes: F1. Regime officers who fled abroad: G1.</td></tr>
+  <tr><td class="code">D5 Economy and living</td><td>Prices, salaries, electricity, bread, the currency, reconstruction. <span class="ex">Example: "A salary does not last a week"</span></td><td>"They lifted the sanctions" alone: F5. With its effect on daily life: D5 and F5.</td></tr>
+  <tr><td class="code">D6 Refugees</td><td>Syrians going back, camps, deportation, displaced people. <span class="ex">Example: "Every Syrian should go back"</span></td><td></td></tr>
+  <tr><td class="code">D7 Islamists and jihadists</td><td>A judgement on the Islamist or jihadist character of the new rulers and factions, positive or negative: "terrorists", "al-Qaeda", "ISIS", sharia, foreign fighters. <span class="ex">Example: "They swapped a dictator for jihadists"</span></td><td>The name "al-Jolani" alone is not enough. "ISIS is Israel's creation": F1 then D7. "Al-Sharaa is building a state": D2.</td></tr>
+  <tr class="grp"><td colspan="3">G · General and other</td></tr>
+  <tr><td class="code">G1 Assad and his fall</td><td>Congratulations on the fall, Assad fleeing, judging his rule, before and after. <span class="ex">Example: "Assad fell and the country remained"</span></td><td></td></tr>
+  <tr><td class="code">G2 Commenter's own country</td><td>Commenters talk about their own country or other countries because of Syria. <span class="ex">Example: "When is our turn?"</span></td><td>If they talk about their country's role in Syria: F7.</td></tr>
+  <tr><td class="code">G3 Media and the channel</td><td>A judgement on the coverage, the channel, a guest or the presenter for what they said. <span class="ex">Example: "Biased report", "The guest is stirring up strife"</span></td><td>Praise for the presenter with no content, or talk about ads or sound: not related.</td></tr>
+  <tr><td class="code">G4 Other</td><td>Clear content that fits no topic above.</td><td class="warn">Write in the note what it is about, e.g. "personal story", "Palestine" or "general religion".</td></tr>
+</table>
+
+<h2 class="pb">Feelings</h2>
+<p>Pick one feeling, the strongest in the comment. If two are equal, take the feeling of the last sentence.</p>
+<table class="topics">
+  <tr><th>Feeling</th><th>When to pick it</th><th>Example</th></tr>
+  <tr><td class="code">T1 Joy and relief</td><td>Joy at an event, such as the fall or freedom</td><td>"Thank God we are free", "Congratulations"</td></tr>
+  <tr><td class="code">T2 Hope</td><td>A good wish for the future</td><td>"I hope it becomes stable"</td></tr>
+  <tr><td class="code">T3 Fear and pessimism</td><td>A bad expectation for the future, even said calmly</td><td>"Worse is coming", "It will be divided"</td></tr>
+  <tr><td class="code">T4 Anger and blame</td><td>Any negative judgement or accusation, even said calmly, an insult, or a call for punishment</td><td>"Traitors", "They caused the ruin"</td></tr>
+  <tr><td class="code">T5 Sarcasm</td><td>Says something and means the opposite, or mocks</td><td>"Enjoy your freedom 😂"</td></tr>
+  <tr><td class="code">T6 Neutral</td><td>News, a question or analysis with no blame and no bad expectation</td><td>"The meeting is tomorrow in Damascus"</td></tr>
+  <tr><td class="code">T7 Mixed</td><td>Very rare: two feelings exactly equal and no last sentence decides</td><td></td></tr>
+  <tr><td class="code">T8 Sadness and sympathy</td><td>Mercy, grief or sympathy with victims</td><td>"May he rest in peace", "My heart aches"</td></tr>
+  <tr><td class="code">T9 Support and praise</td><td>Praising or backing a person or side</td><td>"God protect you, Mr President", "Well done"</td></tr>
+</table>
+
+<h3>Where people usually hesitate</h3>
+<ul>
+  <li>Joy or support? Joy at an event is T1. Admiration for a person or side is T9.</li>
+  <li>Anger or sadness? Words against the oppressor are T4. Words about or to the victim are T8.</li>
+  <li>Anger or neutral? If there is any blame or negative judgement, it is T4.</li>
+  <li>Fear or neutral? If there is a bad expectation, it is T3.</li>
+  <li>Sarcasm beats the literal words.</li>
+</ul>
+
+<h3>Religious phrases (common in Arabic comments)</h3>
+<table>
+  <tr><th>Phrase</th><th>Feeling</th></tr>
+  <tr><td><span class="ar">حسبنا الله ونعم الوكيل</span> (God is enough for us)</td><td>T4</td></tr>
+  <tr><td><span class="ar">لا حول ولا قوة إلا بالله</span>، <span class="ar">إنا لله وإنا إليه راجعون</span>، <span class="ar">رحمه الله</span></td><td>T8, unless followed by fear of what is coming, then T3</td></tr>
+  <tr><td><span class="ar">الله أكبر ولله الحمد</span>، <span class="ar">الحمد لله على الخلاص</span></td><td>T1</td></tr>
+  <tr><td><span class="ar">الله أكبر</span> alone</td><td>T1 under a video about the fall or a victory, otherwise pick "Unsure"</td></tr>
+</table>
+
+<h2>Worked examples</h2>
+<table class="topics">
+  <tr><th>Comment (paraphrased)</th><th>Type</th><th>Topic</th><th>Feeling</th></tr>
+  <tr><td>"Bashar the animal finally ran away 😂"</td><td>Specific</td><td>G1</td><td>T5</td></tr>
+  <tr><td>"Execute the thieves and arm the people"</td><td>Specific</td><td>D4</td><td>T4</td></tr>
+  <tr><td>"America, Israel and Turkey are the winners"</td><td>Specific</td><td>F5, F1, F4</td><td>The strongest: T4 or T3</td></tr>
+  <tr><td>A long military analysis naming many countries</td><td>Specific</td><td>The three main countries by their role in Syria</td><td>T6 if no feeling shows</td></tr>
+  <tr><td>"All Alawites are killers"</td><td>Specific</td><td>D1</td><td>T4</td></tr>
+  <tr><td>"The coast should break away"</td><td>Specific</td><td>D2, plus D1 if a sect is named</td><td>Depends on the words</td></tr>
+  <tr><td>"The guest is stirring up strife"</td><td>Specific</td><td>G3</td><td>T4</td></tr>
+  <tr><td>"Algeria is next"</td><td>Specific</td><td>G2</td><td>Depends on the words</td></tr>
+  <tr><td>"Algeria backed Assad"</td><td>Specific</td><td>F7</td><td>T4</td></tr>
+  <tr><td>"O God, complete our brothers' revolution"</td><td>Specific</td><td>G1</td><td>T2</td></tr>
+  <tr><td>"Congratulations to the Syrian people, greetings from Egypt"</td><td>Specific</td><td>G1</td><td>T1</td></tr>
+  <tr><td>"May he rest in peace"</td><td>Emotional only</td><td></td><td>T8</td></tr>
+  <tr><td>"Greetings from Yemen", "God protect the country", "The presenter looks funny"</td><td>Not related</td><td></td><td></td></tr>
+</table>
+
+</body>
+</html>

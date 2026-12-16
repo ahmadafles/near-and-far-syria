@@ -1,0 +1,9 @@
+﻿hyp,reweighted,units,diff,ci_lo,ci_hi,same_dir,needed,per_unit,rule,verdict
+H1,False,6,-0.0792,-0.1192,-0.0379,0/6,4,AJ -0.071; ARB -0.039; BBC -0.031; DW -0.116; F24 -0.152; TRT -0.067,reversed,معكوسة
+H1,True,6,-0.0871,-0.1306,-0.0447,0/6,4,AJ -0.069; ARB -0.056; BBC -0.036; DW -0.126; F24 -0.164; TRT -0.072,reversed,معكوسة
+H2,False,6,-0.0863,-0.1298,-0.0483,0/6,4,AJ -0.095; ARB -0.070; BBC -0.098; DW -0.090; F24 -0.089; TRT -0.075,reversed,معكوسة
+H2,True,6,-0.0869,-0.1284,-0.048,0/6,4,AJ -0.095; ARB -0.088; BBC -0.095; DW -0.081; F24 -0.098; TRT -0.064,reversed,معكوسة
+H3a,False,5,-0.0724,-0.1021,-0.0453,0/5,4,AJ_ar -0.077; ARB_ar -0.108; BBC_ar -0.099; DW_ar -0.053; TRT_ar -0.025,reversed,معكوسة
+H3a,True,5,-0.0727,-0.1018,-0.0451,0/5,4,AJ_ar -0.080; ARB_ar -0.106; BBC_ar -0.099; DW_ar -0.053; TRT_ar -0.025,reversed,معكوسة
+H3b,False,5,-0.083,-0.099,-0.0654,0/5,4,AJ_ar -0.058; ARB_ar -0.098; BBC_ar -0.096; DW_ar -0.079; TRT_ar -0.084,reversed,معكوسة
+H3b,True,5,-0.0841,-0.0994,-0.0668,0/5,4,AJ_ar -0.062; ARB_ar -0.099; BBC_ar -0.096; DW_ar -0.079; TRT_ar -0.084,reversed,معكوسة

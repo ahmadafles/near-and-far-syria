@@ -1,0 +1,92 @@
+
+== ALL 400 ==
+type (3 values): agreement 90%, kappa 0.69 (n 400)
+specific vs not (H relevance): agreement 90%, kappa 0.68 (n 400)
+first topic exact (both specific): agreement 91%, kappa 0.90 (n 306)
+foreign F1-F6 anywhere (H1): agreement 98%, kappa 0.95 (n 306)
+foreign incl F7: agreement 97%, kappa 0.94 (n 306)
+domestic D anywhere (H2): agreement 95%, kappa 0.89 (n 306)
+security or economy D4/D5 (H3b): agreement 99%, kappa 0.92 (n 306)
+tone (9 values, both coded): agreement 93%, kappa 0.90 (n 381)
+celebration T1 vs rest (H3a): agreement 99%, kappa 0.96 (n 381)
+
+== channel language ar ==
+type (3 values): agreement 88%, kappa 0.69 (n 200)
+specific vs not (H relevance): agreement 88%, kappa 0.69 (n 200)
+first topic exact (both specific): agreement 92%, kappa 0.91 (n 141)
+foreign F1-F6 anywhere (H1): agreement 98%, kappa 0.95 (n 141)
+foreign incl F7: agreement 97%, kappa 0.94 (n 141)
+domestic D anywhere (H2): agreement 96%, kappa 0.91 (n 141)
+security or economy D4/D5 (H3b): agreement 98%, kappa 0.86 (n 141)
+tone (9 values, both coded): agreement 93%, kappa 0.91 (n 190)
+celebration T1 vs rest (H3a): agreement 99%, kappa 0.94 (n 190)
+
+== channel language en ==
+type (3 values): agreement 92%, kappa 0.67 (n 200)
+specific vs not (H relevance): agreement 92%, kappa 0.66 (n 200)
+first topic exact (both specific): agreement 90%, kappa 0.89 (n 165)
+foreign F1-F6 anywhere (H1): agreement 98%, kappa 0.95 (n 165)
+foreign incl F7: agreement 97%, kappa 0.93 (n 165)
+domestic D anywhere (H2): agreement 94%, kappa 0.88 (n 165)
+security or economy D4/D5 (H3b): agreement 100%, kappa 1.00 (n 165)
+tone (9 values, both coded): agreement 93%, kappa 0.89 (n 191)
+celebration T1 vs rest (H3a): agreement 100%, kappa 1.00 (n 191)
+
+== period A ==
+type (3 values): agreement 91%, kappa 0.74 (n 200)
+specific vs not (H relevance): agreement 92%, kappa 0.74 (n 200)
+first topic exact (both specific): agreement 89%, kappa 0.88 (n 151)
+foreign F1-F6 anywhere (H1): agreement 97%, kappa 0.94 (n 151)
+foreign incl F7: agreement 98%, kappa 0.96 (n 151)
+domestic D anywhere (H2): agreement 97%, kappa 0.93 (n 151)
+security or economy D4/D5 (H3b): agreement 99%, kappa 0.85 (n 151)
+tone (9 values, both coded): agreement 93%, kappa 0.91 (n 188)
+celebration T1 vs rest (H3a): agreement 99%, kappa 0.94 (n 188)
+
+== period B ==
+type (3 values): agreement 89%, kappa 0.63 (n 200)
+specific vs not (H relevance): agreement 89%, kappa 0.62 (n 200)
+first topic exact (both specific): agreement 93%, kappa 0.92 (n 155)
+foreign F1-F6 anywhere (H1): agreement 98%, kappa 0.96 (n 155)
+foreign incl F7: agreement 96%, kappa 0.92 (n 155)
+domestic D anywhere (H2): agreement 93%, kappa 0.86 (n 155)
+security or economy D4/D5 (H3b): agreement 99%, kappa 0.96 (n 155)
+tone (9 values, both coded): agreement 92%, kappa 0.89 (n 193)
+celebration T1 vs rest (H3a): agreement 100%, kappa 1.00 (n 193)
+
+== per category, mentioned anywhere (both specific): agreement / kappa / A count / B count ==
+   خ1: 98% / 0.96 / 85 / 84
+   خ2: 100% / 1.00 / 10 / 10
+   خ3: 100% / 0.97 / 18 / 17
+   خ4: 100% / 1.00 / 11 / 11
+   خ5: 99% / 0.96 / 26 / 26
+   خ6: 100% / 0.96 / 15 / 14
+   خ7: 97% / 0.89 / 50 / 43
+   د1: 99% / 0.81 / 11 / 11
+   د2: 94% / 0.83 / 61 / 64
+   د3: 99% / 0.93 / 24 / 21
+   د4: 99% / 0.85 / 7 / 7
+   د5: 100% / 0.96 / 12 / 13
+   د6: 99% / 0.87 / 9 / 7
+   د7: 97% / 0.80 / 32 / 22
+   ع1: 96% / 0.80 / 43 / 30
+   ع2: 100% / 1.00 / 6 / 6
+   ع3: 98% / 0.90 / 38 / 32
+   ع4: 99% / 0.91 / 11 / 13
+
+== per tone, one vs rest: kappa / A count / B count ==
+   ن1: 0.96 / 24 / 24
+   ن2: 0.94 / 19 / 19
+   ن3: 0.83 / 22 / 23
+   ن4: 0.91 / 179 / 170
+   ن5: 0.92 / 72 / 75
+   ن6: 0.76 / 20 / 24
+   ن7: 0.00 / 1 / 0
+   ن8: 0.91 / 12 / 12
+   ن9: 0.90 / 32 / 34
+
+unsure marked: A 16, B 8
+type confusion (A -> B): [(('رد فعل عاطفي فقط', 'يتحدث عن شيء محدد'), 34), (('لا علاقة له بالموضوع', 'يتحدث عن شيء محدد'), 4), (('يتحدث عن شيء محدد', 'رد فعل عاطفي فقط'), 1), (('رد فعل عاطفي فقط', 'لا علاقة له بالموضوع'), 1)]
+tone confusion (A -> B), top 12: [(('ن4', 'ن5'), 4), (('ن4', 'ن6'), 4), (('ن4', 'ن9'), 2), (('ن4', 'ن3'), 2), (('ن6', 'ن3'), 2), (('ن3', 'ن6'), 2), (('ن9', 'ن5'), 1), (('ن7', 'ن4'), 1), (('ن2', 'ن1'), 1), (('ن5', 'ن9'), 1), (('ن5', 'ن4'), 1), (('ن6', 'ن2'), 1)]
+first-topic confusion (A -> B), top 12: [(('ع1', 'د2'), 3), (('خ7', 'د2'), 2), (('ع3', 'ع4'), 2), (('خ7', 'خ1'), 2), (('د7', 'د2'), 2), (('خ6', 'د3'), 1), (('ع3', 'د2'), 1), (('خ4', 'د2'), 1), (('خ6', 'د5'), 1), (('ع2', 'د1'), 1), (('د6', 'د7'), 1), (('ع3', 'خ6'), 1)]
+rows with any disagreement (type, topics or tone): 125 of 400

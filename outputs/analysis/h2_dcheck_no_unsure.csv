@@ -1,0 +1,3 @@
+﻿reweighted,units,raw_diff,corrected_diff,ci_lo,ci_hi,same_dir,rule,ar_level,en_level,per_unit,verdict
+False,6,0.119,0.171,0.0764,0.2635,6/6,holds,0.5447,0.3737,AJ +0.152; ARB +0.189; BBC +0.154; DW +0.190; F24 +0.162; TRT +0.179,تأكدت بعد التصحيح
+True,6,0.0837,0.1509,0.0632,0.2439,6/6,holds,0.5352,0.3843,AJ +0.148; ARB +0.145; BBC +0.157; DW +0.153; F24 +0.158; TRT +0.144,تأكدت بعد التصحيح

@@ -1,0 +1,434 @@
+{
+  "version": "FROZEN 2026-12-11 after the precision check (outputs/entities/precision_results.csv). Removed: غولاني (80%), النتن (80%). Do not edit without a dated note.",
+  "notes": [
+    "Written in natural spelling. scripts/entities.py applies the same normalisation to these words and to every comment.",
+    "tokens: single words. Arabic tokens are matched after stripping the prefixes و ف + ب ك ل + ال, so write them without ال.",
+    "need_al: Arabic tokens that count only when written with ال (or after a listed title word), because the bare form has another common meaning.",
+    "phrases: multi-word expressions, matched on the normalised text.",
+    "exclude_phrases: removed from the text before matching (other meanings).",
+    "risky: kept for now, decided by the precision check (90% rule).",
+    "F7 (other countries) is NOT in the list witness: commenters often name their own country in greetings, which the codebook does not count. The witness covers F1-F6 and is compared with the classifier's F1-F6 share.",
+    "risky_* words that remain passed the precision check (90% rule) and count like any other word."
+  ],
+  "naming": {
+    "jolani": {
+      "ar_tokens": [
+        "جولاني",
+        "جولانى",
+        "جولانيه",
+        "جولني",
+        "جولانيي",
+        "جولانسكي"
+      ],
+      "en_tokens": [
+        "jolani",
+        "julani",
+        "joulani",
+        "jawlani",
+        "jolany",
+        "aljolani",
+        "aljulani",
+        "julaani",
+        "jolanis",
+        "jollani",
+        "jolaani",
+        "djoulani",
+        "jolansky",
+        "jewlani",
+        "aljewlani"
+      ],
+      "phrases": [],
+      "risky_en_tokens": [
+        "golani"
+      ],
+      "risky_ar_tokens": []
+    },
+    "sharaa": {
+      "ar_tokens": [],
+      "ar_need_al": [
+        "شرع"
+      ],
+      "ar_title_words": [
+        "احمد",
+        "أحمد",
+        "الرئيس",
+        "السيد"
+      ],
+      "en_tokens": [
+        "sharaa",
+        "alsharaa",
+        "sharaas",
+        "alshara"
+      ],
+      "risky_en_tokens": [
+        "shara"
+      ],
+      "phrases": []
+    },
+    "exclude_phrases": [
+      "شرع الله",
+      "حكم الشرع",
+      "الشرع الإسلامي",
+      "الشرع الاسلامي",
+      "الشرع الحنيف",
+      "الشرع الشريف",
+      "أحكام الشرع",
+      "مقاصد الشرع",
+      "نصوص الشرع",
+      "golani brigade",
+      "golan heights",
+      "golani brigade",
+      "لواء غولاني"
+    ]
+  },
+  "actors": {
+    "F1": {
+      "name": "Israel",
+      "ar_tokens": [
+        "إسرائيل",
+        "إسرائيلي",
+        "إسرائيلية",
+        "إسرائيليين",
+        "إسرائيليون",
+        "صهاينة",
+        "صهيوني",
+        "صهيونية",
+        "صهيونيين",
+        "صهيونيه",
+        "نتنياهو",
+        "اسراءيل",
+        "اسرايل",
+        "اسرييل",
+        "سراييل",
+        "اسرايلي",
+        "اسرايليه",
+        "اسراءيلي",
+        "اسراءيليه",
+        "اسراييلين",
+        "اسرايليين",
+        "اسرايلين",
+        "اسريل",
+        "اسراءل",
+        "نتانياهو",
+        "نتنياهوا",
+        "نتانيهو",
+        "صهيانه",
+        "اسراخيل"
+      ],
+      "ar_need_al": [
+        "كيان"
+      ],
+      "en_tokens": [
+        "israel",
+        "israeli",
+        "israelis",
+        "israhell",
+        "isreal",
+        "zionist",
+        "zionists",
+        "zionism",
+        "idf",
+        "netanyahu",
+        "bibi",
+        "israil",
+        "isreali",
+        "israels",
+        "izrael",
+        "izreal",
+        "isrealis",
+        "isreals",
+        "israhel",
+        "isrhell",
+        "isrehell",
+        "israeil",
+        "isrel",
+        "israli",
+        "israili",
+        "natanyahu",
+        "netenyahu",
+        "nethanyahu",
+        "natenyahu",
+        "nathanyahu",
+        "zionis",
+        "satanyahu"
+      ],
+      "phrases": [
+        "تل أبيب",
+        "tel aviv"
+      ],
+      "exclude_phrases": [],
+      "risky_ar_need_al": [],
+      "risky_ar_tokens": [
+        "صهيون"
+      ]
+    },
+    "F2": {
+      "name": "Russia",
+      "ar_tokens": [
+        "روسيا",
+        "روس",
+        "روسي",
+        "روسية",
+        "بوتين",
+        "موسكو",
+        "حميميم",
+        "كرملين",
+        "بوتن",
+        "روسياء",
+        "حميمين"
+      ],
+      "en_tokens": [
+        "russia",
+        "russian",
+        "russians",
+        "putin",
+        "moscow",
+        "kremlin",
+        "hmeimim",
+        "khmeimim",
+        "rusia",
+        "russie",
+        "rusya",
+        "rusian",
+        "putins",
+        "ruzzia",
+        "ruzzian"
+      ],
+      "phrases": [],
+      "exclude_phrases": []
+    },
+    "F3": {
+      "name": "Iran and allies",
+      "ar_tokens": [
+        "إيران",
+        "إيراني",
+        "إيرانية",
+        "إيرانيين",
+        "مجوس",
+        "مجوسي",
+        "صفوي",
+        "صفوية",
+        "صفويين",
+        "خامنئي",
+        "ملالي",
+        "سليماني",
+        "نصرالله",
+        "ايرانين",
+        "ايرانيون",
+        "خامني",
+        "خامنايي",
+        "مجوسيه"
+      ],
+      "en_tokens": [
+        "iran",
+        "iranian",
+        "iranians",
+        "hezbollah",
+        "hizbollah",
+        "hizballah",
+        "hizbullah",
+        "khamenei",
+        "irgc",
+        "mullahs",
+        "ayatollah",
+        "ayatollahs",
+        "soleimani",
+        "nasrallah",
+        "hezbolla",
+        "hezbolah",
+        "hezbola",
+        "hezbullah",
+        "hizballa",
+        "hizbulla",
+        "hezballa",
+        "irani",
+        "irans"
+      ],
+      "phrases": [
+        "حزب الله",
+        "حزب اللات",
+        "نصر الله",
+        "الحرس الثوري"
+      ],
+      "exclude_phrases": [
+        "حزب الله هم"
+      ],
+      "risky_ar_tokens": [
+        "خامنه"
+      ]
+    },
+    "F4": {
+      "name": "Turkey",
+      "ar_tokens": [
+        "تركيا",
+        "أتراك",
+        "تركي",
+        "تركية",
+        "أردوغان",
+        "اردوغان",
+        "أنقرة",
+        "اردغان",
+        "اوردغان",
+        "اوردوغان",
+        "اردوكان",
+        "اردوخان",
+        "اردوقان",
+        "اردوعان",
+        "قردوغان",
+        "قردوخان"
+      ],
+      "en_tokens": [
+        "turkey",
+        "turkish",
+        "turks",
+        "turkiye",
+        "erdogan",
+        "ankara",
+        "turkeye",
+        "turky",
+        "turkia",
+        "turkie",
+        "turkye",
+        "turkiya",
+        "turkei",
+        "turkyie",
+        "turkeys",
+        "erdogans",
+        "erdogon",
+        "erdogen",
+        "erdoghan",
+        "turk"
+      ],
+      "phrases": [],
+      "exclude_phrases": [],
+      "risky_ar_need_al": [
+        "ترك"
+      ]
+    },
+    "F5": {
+      "name": "USA",
+      "ar_tokens": [
+        "أمريكا",
+        "أميركا",
+        "أمريكان",
+        "أمريكي",
+        "أمريكية",
+        "أمريكيين",
+        "أميركي",
+        "أميركية",
+        "واشنطن",
+        "ترامب",
+        "ترمب",
+        "بايدن",
+        "بنتاغون",
+        "امريكه",
+        "امريكاء",
+        "اميركان",
+        "امريكيا",
+        "امريكيون",
+        "امركيه",
+        "امركيا",
+        "امركي",
+        "امريكين",
+        "اميركيين"
+      ],
+      "en_tokens": [
+        "america",
+        "american",
+        "americans",
+        "usa",
+        "washington",
+        "trump",
+        "biden",
+        "pentagon",
+        "cia",
+        "amerika",
+        "amerikka",
+        "americains",
+        "amerikan",
+        "trumps",
+        "bidens"
+      ],
+      "phrases": [
+        "البيت الأبيض",
+        "الولايات المتحدة",
+        "united states",
+        "white house"
+      ],
+      "exclude_phrases": []
+    },
+    "F6": {
+      "name": "The West and Europe",
+      "ar_tokens": [
+        "أوروبا",
+        "أوربا",
+        "أوروبي",
+        "أوروبيين",
+        "ألمانيا",
+        "ألمان",
+        "فرنسا",
+        "فرنسيين",
+        "بريطانيا",
+        "بريطانيين",
+        "إنجلترا",
+        "إنجليز",
+        "ماكرون",
+        "ناتو",
+        "اوروبيون",
+        "فرنسيون",
+        "اوروبين"
+      ],
+      "ar_need_al": [
+        "غرب",
+        "غربيين"
+      ],
+      "risky_ar_tokens": [
+        "ألماني",
+        "ألمانية",
+        "فرنسي",
+        "فرنسية",
+        "بريطاني",
+        "بريطانية",
+        "أوروبية"
+      ],
+      "en_tokens": [
+        "west",
+        "western",
+        "westerners",
+        "europe",
+        "european",
+        "europeans",
+        "eu",
+        "nato",
+        "germany",
+        "germans",
+        "france",
+        "britain",
+        "uk",
+        "england",
+        "macron",
+        "scholz",
+        "starmer",
+        "brits",
+        "europa",
+        "britian",
+        "europian"
+      ],
+      "risky_en_tokens": [
+        "german",
+        "french",
+        "british"
+      ],
+      "phrases": [
+        "الدول الغربية",
+        "الحكومات الغربية",
+        "الاتحاد الأوروبي"
+      ],
+      "exclude_phrases": [
+        "west bank",
+        "الضفة الغربية",
+        "western union"
+      ]
+    }
+  }
+}

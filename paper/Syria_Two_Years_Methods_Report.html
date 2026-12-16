@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Near and Far: How Arabic- and English-Language Commenters Discussed Syria After Assad. Methods and Results Report</title>
+<link rel="stylesheet" href="paper.css">
+</head>
+<body>
+
+<header class="title">
+<p class="kicker">Methods and results report · Version 1.1 · December 2026</p>
+<h1>Near and Far: How Arabic- and English-Language Commenters Discussed Syria After Assad</h1>
+<p class="subtitle">A pre-registered computational analysis of 345,372 YouTube comments on the Arabic and English channels of seven international broadcasters, at the fall of Assad and two years later</p>
+<p class="author">Ahmad Afles<br><span>Independent researcher, Doha · <a href="https://ahmadafles.netlify.app">ahmadafles.netlify.app</a></span></p>
+</header>
+
+<section class="abstract">
+<h2>Abstract</h2>
+<p>When the Assad government fell on 8 December 2024, seven international broadcasters (Al Jazeera, Al Arabiya, BBC, DW, Euronews, France 24 and TRT) covered Syria on both an Arabic and an English YouTube channel. Comparing the two channels of one organisation keeps the newsroom constant and changes the language of the audience. I asked what commenters discussed in the month after the fall and in the month of the second anniversary. From 499,066 comments, I analysed 345,372 written within 48 hours of publication on 1,779 videos about Syria. An open-weight language model coded each comment's topics and tone after being tested against 400 comments coded independently by two people. The hypotheses were fixed on 9 December 2026 and the full decision rule on 11 December, before any comment was read, and the analysis code was tested on shuffled data and then run once.</p>
+<p>In the fall month, about half of the English-language comments that discussed a subject named an outside power, against about a third in Arabic, a gap of 17.8 percentage points (95% CI 13.8 to 22.0). Arabic-language commenters talked more about Syria itself, its new government, the former regime's crimes and security (+11.9 points, 8.2 to 15.3). Both gaps appear in all six organisations and hold when videos on the same topic are compared. The domestic gap does not shrink after a correction for the model's errors. For the external-actor gap, corrections chosen after the main run disagree on its size, while human-coded checks support its direction. Joy among Arabic-language commenters fell by the anniversary, a result that meets the rule but is fragile. A predicted rise in security and economic concern was too small to confirm. Meanwhile the channels largely stopped covering Syria. DW News went from 27.9% of its uploads to 0.3%.</p>
+</section>
+
+<section class="keyfind">
+<h2>Key findings</h2>
+<ul>
+<li><em>Same newsroom, different emphases.</em> English-language commenters turned more often to Israel, the United States and Turkey, and Arabic-language commenters to Syria's own affairs. This held in all six organisations and in 308 matched pairs of same-topic videos published hours apart. Much common ground remained. Assad and the fall were among the top two subjects in both languages.</li>
+<li><em>The story left the screen.</em> Syria's share of uploads fell from 60.6% to 8.3% on DW Arabic and from 27.9% to 0.3% on DW News, which left too little English coverage at the anniversary to compare the two audiences.</li>
+<li><em>Celebration cooled, anger stayed.</em> Joy fell from 11.3% to 6.5% of Arabic-language comments with a tone (a fragile result), while anger and blame stayed at about half in both periods.</li>
+</ul>
+</section>
+
+<nav class="toc">
+<h2>Contents</h2>
+<ol>
+<li>Questions and why they matter</li>
+<li>Design and pre-registration</li>
+<li>Data collection</li>
+<li>Measurement: the codebook and human coding</li>
+<li>Automated classification and its validation</li>
+<li>Confirmatory analysis</li>
+<li>Results for the four hypotheses</li>
+<li>Descriptive and exploratory findings</li>
+<li>Limitations</li>
+<li>Ethics, privacy and reproducibility</li>
+<li>Contributions</li>
+<li>References</li>
+</ol>
+<p class="small">Appendices: A. Codebook · B. Robustness · C. Amendment log · D. Analysis map</p>
+</nav>
+
+<h2>1. Questions and why they matter</h2>
+<p>International broadcasters increasingly run parallel channels in Arabic and English. The same newsroom, often with the same footage, reaches two language communities whose composition is unknown but plausibly different. The fall of the Assad government in December 2024 was a rare moment when both communities watched the same event in large numbers, and the second anniversary offers a natural point of comparison. YouTube comments are not public opinion, but they are a large, timestamped and public record of how self-selected audiences react to news. They allow a comparison that surveys rarely provide, of two language audiences of the same outlet, on the same day, under the same editorial roof.</p>
+<p>The study asks one main question. What did commenters on Arabic- and English-language news videos about Syria talk about, and how did this change between the month after the fall and the month of the second anniversary? Four hypotheses were written before any comment was collected (9 December 2026).</p>
+<table>
+<thead><tr><th>ID</th><th>Hypothesis</th><th>Comparison</th></tr></thead>
+<tbody>
+<tr><td>H1</td><td>Commenters writing in English mention external actors more often than commenters writing in Arabic.</td><td>English vs Arabic, fall month</td></tr>
+<tr><td>H2</td><td>Commenters writing in Arabic mention Syria's domestic affairs more often than commenters writing in English.</td><td>Arabic vs English, fall month</td></tr>
+<tr><td>H3a</td><td>A celebratory tone (joy and relief) is more common in the fall month than in the anniversary month.</td><td>Arabic channels, fall vs anniversary month</td></tr>
+<tr><td>H3b</td><td>Security and the economy are mentioned more often in the anniversary month than in the fall month.</td><td>Arabic channels, anniversary vs fall month</td></tr>
+</tbody>
+</table>
+<p>Throughout, "Arabic-language commenters" means people who commented in Arabic on these channels, and the same for "English-language commenters". Nothing here describes Arabs, Westerners or Syrians as populations. The English-language side in particular is not "the West". Four of the six organisations compared are based in the region or in Turkey, and their English-language audiences plausibly include many South Asian, Turkish, African and diaspora viewers.</p>
+
+<h2>2. Design and pre-registration</h2>
+<h3>2.1 Paired channels</h3>
+<p>Seven organisations run both an Arabic and an English YouTube channel: Al Jazeera, Al Arabiya, BBC, DW, Euronews, France 24 and TRT. They differ in ownership. BBC, DW, France 24 and Euronews are European public or publicly funded broadcasters, Al Jazeera and TRT are linked to the states of Qatar and Turkey, and Al Arabiya is Saudi-owned. Comparing the two channels of one organisation holds the institution constant and varies the language, which a comparison of unrelated Arabic and English outlets cannot do. Each channel receives equal weight, so that a very large channel such as Al Jazeera Arabic cannot dominate a pooled average. Some channels are small, and Al Arabiya English, one of the six units for H1 and H2, has only 14 analysis videos in the fall month.</p>
+<h3>2.2 Periods</h3>
+<p>The <em>fall month</em> (period A in the scripts) runs from 8 December 2024 to 7 January 2025. The <em>anniversary month</em> (period B) runs from 8 November to 8 December 2026. Dates are in Damascus time.</p>
+<h3>2.3 Decision rule, fixed in advance</h3>
+<p>A hypothesis is called <em>confirmed</em> only if all of the following hold, both in the original analysis and in a <em>re-weighted</em> analysis, which compares the two sides as if both channels had published the same mix of video topics (Section 6.3):</p>
+<ol>
+<li>the difference is at least 5 percentage points in the expected direction</li>
+<li>its 95% confidence interval, from a stratified cluster bootstrap, excludes zero</li>
+<li>the difference has the expected sign in at least two thirds of the qualifying <em>units</em>, with at least four units. Units are organisations for H1 and H2 and Arabic channels for H3a and H3b</li>
+</ol>
+<p>A channel qualifies for a period only if it has at least five analysis videos in that period. If a hypothesis meets the rule in the original analysis but not after re-weighting, the report states that the difference reflects what the channels published rather than how their audiences reacted.</p>
+<h3>2.4 Three layers of claims</h3>
+<p>Every number in this report belongs to one of three layers. The confirmatory layer holds only the four hypotheses and is the only place where the word "confirmed" is used. The descriptive layer reports levels and distributions without a verdict. The exploratory layer contains questions fixed before the comments were read (11 December 2026) and, where marked, ideas that arose after seeing data. Exploratory results are reported as questions, not findings.</p>
+<h3>2.5 Amendments</h3>
+<p>The governing rule was that the design may change after seeing counts, never after seeing results. Every change was written down with its date and reason before the data it concerned were analysed (Appendix C). The hypotheses were fixed on 9 December, before any comment was collected, and the full decision rule on 11 December, after collection but before any comment was read. Both are time-stamped in version control, which will be published with this report, rather than in a public registry. During feasibility checks, pooled totals across all cells were seen (for example the most common tone overall), but no comparison between languages or periods. The two most consequential amendments, both made on 10 to 11 December before any comment was read, were the following. First, English-language coverage of Syria in the anniversary month turned out to be too thin for a paired test (only one English channel reached five analysis videos), so H1 and H2 are tested in the fall month only and H3a and H3b in Arabic only. Second, the re-weighting condition and the matched-pairs check were added because comments follow the topic of the video, so any difference between channels could reflect their agendas rather than their audiences.</p>
+
+<figure class="pipeline">
+<div class="flow">
+<div class="step"><b>4,740</b><span>candidate videos, 14 channels</span></div>
+<div class="step"><b>1,779</b><span>videos about Syria with ≥ 20 comments in 48 h</span></div>
+<div class="step"><b>499,066</b><span>top-level comments collected</span></div>
+<div class="step"><b>345,372</b><span>comments analysed, 196,547 accounts</span></div>
+<div class="step"><b>18 topics · 9 tones</b><span>open-weight model, ~25 GPU hours</span></div>
+<div class="step"><b>1 run</b><span>blind-tested, frozen code</span></div>
+</div>
+<div class="flow human">
+<div class="step"><b>200</b><span>videos judged by hand for relevance</span></div>
+<div class="step"><b>400</b><span>gold comments, two independent coders</span></div>
+<div class="step"><b>400</b><span>validation comments for error correction</span></div>
+<div class="step"><b>100 + 30</b><span>video topics and matched pairs checked by hand</span></div>
+</div>
+<figcaption><span class="fn">Figure 1.</span> The pipeline in numbers (top, read left to right) and the human checks behind each automated step (bottom).</figcaption>
+</figure>
+
+<h2>3. Data collection</h2>
+<h3>3.1 Videos</h3>
+<p>Videos were collected through the YouTube Data API v3. For the fall month, each channel was searched with Arabic or English keywords that match titles, descriptions and tags. For the anniversary month, each channel's complete uploads list was read and filtered by the same keywords, with stronger terms required when the match was in the description only. The resulting candidate pool held 4,740 videos after the completeness audits below.</p>
+<p>Because the two periods were collected in different ways, I audited the search directly. For the seven channels whose uploads list still reaches December 2024, the search found 436 of the 443 relevant fall-month videos that meet the comment threshold (98.4%), and the seven missed videos were added. In a recent week across all fourteen channels, the search found 120 of 121 such videos (99.2%). Collection method therefore cannot explain the difference between the periods.</p>
+<h3>3.2 Is a video about Syria?</h3>
+<p>A video counts as being about Syria if Syria is its main subject as shown by its title and description (events in Syria, Syrians, actions of other states in Syria, or the former regime). A keyword rule was rejected after a manual check showed that about a third of the videos it excluded were in fact about Syria. Each video was judged as main, partial or unrelated from its title and description by a large language model (Claude Opus 5.5, Anthropic) used as an annotation tool. The model was first validated against 200 videos that I coded by hand, sampled 50 per language and period, half from deliberately ambiguous cases, with channel and date hidden. Agreement was 96.5% on the three categories (Cohen's κ = 0.93, a measure of agreement corrected for chance where 1 is perfect and 0 is chance level) and 99.5% on main versus not main (κ = 0.99), the distinction the analysis uses. All seven disagreements involved the partial category. The full set of judgments is part of the replication material. Of the 4,740 candidates, 4,268 were judged main, 165 partial, 254 unrelated and 53 remained undecided. Only main videos enter the analysis.</p>
+<h3>3.3 Comments and the 48-hour window</h3>
+<p>All top-level comments (replies excluded) were collected for every candidate video with at least 20 comments in total, on 11 December 2026, with a re-collection on 13 December. The collected counts match YouTube's own counters (100% in the fall month, 102 to 104% in the anniversary month, where comments were still arriving), and no video returned less than 80% of its counter. In total, 499,066 top-level comments were stored.</p>
+<p>A video posted two years ago has had two years to collect comments, while one posted last week has not. To compare like with like, only comments written within N days of publication are analysed. N was fixed before collection by a rule based on timestamps alone: for each fall-month video, the hours needed to reach 90% of its first-month comments, with the median rounded up to whole days. The median was 37 hours, so N = 2 days. The first 48 hours hold on average 83% of a video's first-month comments in Arabic and 88% in English.</p>
+<h3>3.4 Analysis set</h3>
+<p>A video enters the analysis if it is judged main and has at least 20 comments within 48 hours (a second threshold, applied after the 20-comment collection threshold). Comments enter if they are in the channel's language (2,816 excluded) and are not an exact repeat of the same text by the same account on the same video (2,083 further excluded). Table 1 shows each step from the comments collected to the comments analysed. Accounts with bursts or repeated texts were flagged (457 by repeated text, 473 by posting five comments within ten minutes) and excluded only in a robustness check, since common prayers and slogans are written by thousands of different people and are not evidence of automation.</p>
+<table>
+<caption>Table 1. From collected comments to the analysis set.</caption>
+<tbody>
+<tr><td colspan="5"><em>Comment flow, all channels:</em> 499,066 collected → 462,862 on analysis videos (36,204 on videos not judged main or under 20 comments in 48 h) → 350,271 within 48 hours of publication → 347,455 in the channel's language → <b>345,372</b> after removing exact repeats</td></tr>
+</tbody>
+<thead><tr><th></th><th>Arabic, fall month</th><th>Arabic, anniversary month</th><th>English, fall month</th><th>English, anniversary month</th></tr></thead>
+<tbody>
+<tr><td>Videos</td><td>1,122</td><td>138</td><td>506</td><td>13</td></tr>
+<tr><td>Comments analysed</td><td>251,470</td><td>12,673</td><td>80,358</td><td>871</td></tr>
+<tr><td>of which specific (S)</td><td>202,487</td><td>10,041</td><td>70,950</td><td>791</td></tr>
+<tr><td>of which emotional only (E)</td><td>41,537</td><td>1,791</td><td>6,592</td><td>57</td></tr>
+<tr><td>of which unrelated (U)</td><td>7,446</td><td>841</td><td>2,816</td><td>23</td></tr>
+<tr><td>Channels with ≥ 5 videos</td><td>7</td><td>5</td><td>6</td><td>1</td></tr>
+</tbody>
+</table>
+<p>The analysis set contains 345,372 comments from 196,547 distinct (hashed) accounts on 1,779 videos with about 400 million views in total. The English anniversary cell is too small for any inference and is reported descriptively only.</p>
+
+<h2>4. Measurement: the codebook and human coding</h2>
+<h3>4.1 The codebook</h3>
+<p>Each comment receives a type, up to three topics and one tone (Appendix A). The type separates <em>specific</em> comments (S), which name or clearly refer to a subject, from purely emotional reactions with no identifiable subject (E) and unrelated content (U). Topic measures are computed among specific comments, that is, among comments that discuss a subject. Topics fall into three families: seven external actors (F1 to F7), seven domestic subjects (D1 to D7) and four general categories (G1 to G4). Topic and tone are coded separately, because a comment praising Turkey and one cursing Turkey are both about Turkey. A passing mention does not count as a topic, since counting every country name that appears would inflate external actors and bias the test in favour of H1.</p>
+<p>Three rules shaped the measures. Topics are coded from what the comment itself says, not from the video, otherwise the measure would capture the channel's agenda. Short religious formulas such as "God is enough for us" (<em>ḥasbunā Allāh wa niʿma al-wakīl</em>) are content (emotional or specific), not noise, because they were the most frequent texts in the data and dropping them would have removed more Arabic than English comments and manufactured a language difference by definition. A separate tone for praise and support (T9) keeps praise of the new authorities from being coded as joy at the fall.</p>
+<h3>4.2 Development</h3>
+<p>The codebook went through four drafts. Draft 2 was built after reading 300 development comments balanced across language, period and channel, from which no proportion was ever computed. Draft 3 followed a pilot in which I and the same language model coded 100 new comments independently (the model's codes were committed to version control before I began). Pilot agreement on the hypothesis variables ranged from κ = 0.65 to 0.87, with tone the weakest (κ = 0.68). Draft 3 was frozen before the gold standard was coded.</p>
+<h3>4.3 The gold standard</h3>
+<p>A random sample of 400 comments, 100 per language and period, was coded by two people working independently in different countries, without discussion and without AI tools. Agreement between them sets the ceiling for any automated method.</p>
+<table>
+<caption>Table 2. Agreement between the two human coders on the gold standard (n = 400).</caption>
+<thead><tr><th>Variable</th><th>Raw agreement</th><th>Cohen's κ</th></tr></thead>
+<tbody>
+<tr><td>Any external actor, F1 to F7 (H1 measure)</td><td>97%</td><td>0.94</td></tr>
+<tr><td>Any domestic subject (H2 measure)</td><td>95%</td><td>0.89</td></tr>
+<tr><td>Security or economy (H3b measure)</td><td>99%</td><td>0.92</td></tr>
+<tr><td>Joy and relief (H3a measure)</td><td>99%</td><td>0.96</td></tr>
+<tr><td>Tone, nine categories</td><td>93%</td><td>0.90</td></tr>
+<tr><td>First topic</td><td>91%</td><td>0.90</td></tr>
+<tr><td>Comment type (S, E, U)</td><td>90%</td><td>0.69</td></tr>
+</tbody>
+</table>
+<p>Topic agreement is computed on the 306 comments that both coders typed as specific, and tone on the 381 that both gave a tone. Agreement was similar in Arabic and English. Comment type is the weakest variable for humans as well (κ 0.69), and it is also the model's weakest variable (Section 5.2). The coders disagreed on 125 comments, resolved 120 of them together by returning to the codebook, and left 5 unresolved. The adjudicated codes are the reference against which the model is tested. The gold standard was split before any model was run into 150 comments for prompt development and 250 held out for a single final test (seed 20261212, stratified by language and period).</p>
+
+<h2>5. Automated classification and its validation</h2>
+<h3>5.1 Model choice</h3>
+<p>The selection rule was written before testing: among free, open-weight models, choose the one with the highest agreement with the human gold standard, provided its accuracy is similar in both languages (a gap in κ of at most 0.10 on variables with at least ten positive cases per language), because a model that is better in one language manufactures a difference between the two audiences. The shortlist was GLiClass as a baseline, Qwen3.5-9B, Gemma 4 26B-A4B and, time permitting, a larger Qwen model. Gemma 4 could not be run on the free hardware available (two 16 GB T4 GPUs leave almost no memory for context once its weights are loaded, and its official compressed version, at 14.4 GB, does not fit on a single T4), and the baseline and the larger model were dropped for lack of time. With one runnable model left, the selection rule could not be applied, and the held-out test was used once as a public validation report rather than to choose between models. Section 9 lists this as a limitation.</p>
+<p>The classifier is Qwen3.5-9B (Apache 2.0 licence), run with vLLM in half precision across two T4 GPUs on Kaggle, with temperature 0. The prompt is the codebook itself, condensed, with 20 comments per request and a JSON line of codes per comment. No rationale was stored. Three prompt versions (v1, v1b and v2b) were compared on the development split only. The adopted version, v2b, reduced false topic assignment, at the cost of a lower agreement on security and economy (κ 0.65 to 0.56 on the development split). The prompt is published in the repository. Exact duplicates of the same text under the same video title were classified once (342,642 unique inputs from 350,271). The full run took four sessions and about 25 GPU hours, and ended with no missing or failed comment.</p>
+<h3>5.2 Held-out test</h3>
+<table>
+<caption>Table 3. Model agreement with the adjudicated human codes on the held-out test split (n = 250), measured once on the evaluation run unless stated.</caption>
+<thead><tr><th>Variable</th><th>κ, model vs humans</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>Israel (F1)</td><td>0.82</td><td>gap between languages 0.05</td></tr>
+<tr><td>Russia, Iran, Turkey, United States (F2 to F5)</td><td>0.79 to 1.00</td><td></td></tr>
+<tr><td>Any external actor (H1)</td><td>0.77 Arabic · 0.69 English</td><td>gap 0.08 on the evaluation run, but 0.75 · 0.63 (gap 0.12) on the full-run codes used in the analysis</td></tr>
+<tr><td>Any domestic subject (H2)</td><td>0.61 (0.55 Arabic · 0.67 English)</td><td>gap 0.12, above the 0.10 limit</td></tr>
+<tr><td>Security or economy (H3b)</td><td>0.68</td><td></td></tr>
+<tr><td>Joy and relief (H3a)</td><td>0.55</td><td></td></tr>
+<tr><td>Mean over hypothesis variables</td><td>0.71</td><td>0.67 on the development split</td></tr>
+<tr><td>Comment type · tone · first topic</td><td>0.42 · 0.46 · 0.53</td><td></td></tr>
+<tr><td>Run-to-run agreement, same 250 comments</td><td>86% identical topic sets · 91% identical type</td><td>evaluation run vs full run</td></tr>
+</tbody>
+</table>
+<p>The model agrees with humans less well than humans agree with each other, as expected, and it is weakest on tone and on separating specific from purely emotional comments. Its main systematic error is to assign a topic to 24 of 45 comments that the coders judged purely emotional. Even at temperature 0 the model is not fully repeatable. When the 250 test comments were classified again inside the full run, 14% received a different topic set and 9% a different type, probably because each request batches 20 comments and the neighbours differ.</p>
+<p>The language gap on the H2 measure exceeded the pre-registered limit of 0.10 before the confirmatory run. It was therefore declared in advance that H2 would be reported with a correction for classification error (Section 7.3). The H1 measure passed the limit on the evaluation run (gap 0.08) but not on the full-run codes (gap 0.12). I did not act on this before the confirmatory run, and Section 7.3 reports the post hoc check.</p>
+
+<h2>6. Confirmatory analysis</h2>
+<h3>6.1 Measures</h3>
+<p>H1 is the share of specific comments that mention any external actor (F1 to F7). H2 is the share of specific comments that mention any domestic subject (D1 to D7). H1 and H2 share a denominator and are best read as one finding with two measures, and the requirement that every condition hold in both analyses acts as the protection against multiple comparisons. H3b is the share of specific comments that mention security (D4) or the economy and living conditions (D5). H3a is the share of comments with a tone, specific or emotional, coded as joy and relief (T1).</p>
+<h3>6.2 Weighting and units</h3>
+<p>Proportions are computed per video, averaged within each channel and period, and the difference is averaged over qualifying units with equal weight. For H1 and H2 the units are the six organisations whose Arabic and English channels both have at least five videos in the fall month (Euronews English had three). For H3a and H3b the units are the five Arabic channels with at least five videos in both periods. Confidence intervals come from 2,000 bootstrap draws in which videos are resampled within each channel and period cell (stratified cluster bootstrap, seed 20261216).</p>
+<p>These intervals are conditional on the six organisations and treat the model's codes as given. They do not include classification error, error in the video topics, or the fact that the same account can comment on several videos. Classification error is handled separately in Section 7.3. As a further check, an interval that treats the units themselves as a sample (a t-interval over the per-unit differences, k − 1 degrees of freedom) is wider but still excludes zero for every hypothesis: H1 10.6 to 25.0 (re-weighted 5.4 to 23.3), H2 8.5 to 15.4 (6.8 to 9.9), H3a 2.5 to 10.0 (1.7 to 10.0) and H3b 0.5 to 5.1 (1.2 to 5.1).</p>
+<h3>6.3 Separating audiences from agendas</h3>
+<p>Comments follow the video. If an English channel published more videos about Israeli strikes, its commenters would mention Israel more even if they were identical to the Arabic audience. Two checks address this.</p>
+<p><em>Re-weighting by video topic.</em> Every analysis video received a primary topic from the same list as the comments. The same language model coded all 1,779 videos from their titles and the opening of their descriptions, blind to a reference set of 100 videos that I coded. Agreement on the primary topic was κ = 0.878 against a threshold of 0.60 fixed before measurement (89% exact, κ = 0.95 at the level of topic families). In the re-weighted analysis, each unit's two cells are standardised to the same mix of video topics, with topics that have fewer than five videos on either side pooled.</p>
+<p><em>Matched pairs.</em> An Arabic and an English video of the same organisation, published on the same or the next day and sharing a primary topic, form a candidate pair. One-to-one matching within each organisation and topic maximised the number of pairs and then minimised the time gap (the Hungarian algorithm, a standard method for optimal one-to-one assignment). The pre-set condition of at least 50 pairs in four organisations was met with 308 pairs in six (median gap 5 hours, maximum 39 hours). I reviewed 30 random pairs with the topic hidden. Eight covered the same event, 18 the same topic but a different event, and 4 were rejected (13%), below the pre-set limit of 20%, so the rule was kept and all 308 pairs, including the 4, remain in the analysis. The pairs are therefore same-topic pairs, not same-story pairs, and serve as a supporting witness for H1 and H2, not as a separate test.</p>
+<h3>6.4 Blind testing and the single run</h3>
+<p>Before any real result was computed, the hypothesis script was run on data in which language and period labels were shuffled between videos. With no injected effect, no hypothesis was confirmed. With an injected difference of +8 points all four hypotheses were confirmed, with −8 all were reversed, and with +3 none was confirmed. The code was then frozen in version control (commit b316f30) and run once on the real labels. Every correction script was tested in the same way before its single real run.</p>
+
+<h2>7. Results for the four hypotheses</h2>
+<table>
+<caption>Table 4. Confirmatory results. Differences in percentage points in the expected direction, with 95% bootstrap confidence intervals in brackets. Re-weighted = compared as if both sides had the same mix of video topics.</caption>
+<thead><tr><th></th><th>Original</th><th>Re-weighted by video topic</th><th>Units in expected direction</th><th>Matched pairs (308)</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>H1 external actors, English &gt; Arabic</td><td>+17.8<br><span class="ci">[13.8 to 22.0]</span></td><td>+14.3<br><span class="ci">[11.4 to 17.2]</span></td><td>6 of 6</td><td>+13.2<br><span class="ci">[10.5 to 15.8]</span></td><td class="ok">Confirmed</td></tr>
+<tr><td>H2 domestic affairs, Arabic &gt; English</td><td>+11.9<br><span class="ci">[8.2 to 15.3]</span></td><td>+8.4<br><span class="ci">[5.1 to 11.6]</span></td><td>6 of 6</td><td>+7.2<br><span class="ci">[3.6 to 10.6]</span></td><td class="ok">Confirmed</td></tr>
+<tr><td>H3a joy, fall &gt; anniversary month (Arabic)</td><td>+6.2<br><span class="ci">[4.0 to 8.3]</span></td><td>+5.9<br><span class="ci">[3.5 to 7.9]</span></td><td>5 of 5</td><td>not applicable</td><td class="ok">Confirmed, fragile</td></tr>
+<tr><td>H3b security or economy, anniversary &gt; fall month (Arabic)</td><td>+2.8<br><span class="ci">[0.9 to 4.8]</span></td><td>+3.2<br><span class="ci">[1.2 to 5.3]</span></td><td>5 of 5</td><td>not applicable</td><td class="no">Not confirmed (below 5 points)</td></tr>
+</tbody>
+</table>
+
+<figure>
+<img src="fig/fig2_hypotheses.png" alt="Dot and interval chart of the four hypothesis estimates">
+<figcaption><span class="fn">Figure 2.</span> Estimates and 95% confidence intervals for each hypothesis, original, re-weighted and matched pairs. Diamonds are corrected for classification error (Section 7.3). Filled diamonds use the validation sample and hollow diamonds use Rogan-Gladen on the gold test split. For H2, Rogan-Gladen was the planned correction and the validation sample was designed after it proved too imprecise. Both H1 corrections are post hoc and disagree on size. The dashed line is the pre-registered minimum difference.</figcaption>
+</figure>
+
+<h3>7.1 H1 and H2: the same story, different emphases</h3>
+<p>In the fall month, about half of the specific comments under English videos mentioned at least one external actor, against about a third under Arabic videos of the same organisations. Arabic-language commenters, in turn, talked more about Syria itself: the new government, the crimes of the former regime, internal security and the country's communities. Both differences appear in every one of the six organisations (Figure 3 and Table 5), survive standardising the mix of video topics, and appear in 308 matched pairs of same-topic videos published hours apart. The differences are of emphasis, not of two separate conversations. Assad and the fall were the first subject in Arabic (28.8%) and a close second in English (23.3%, after Israel at 24.7%), and Islamist movements drew the same share in both (7.3% and 7.4%, Section 8.2).</p>
+<table class="compact">
+<caption>Table 5. H1 and H2 differences within each organisation, fall month, original analysis (percentage points).</caption>
+<thead><tr><th></th><th>Al Jazeera</th><th>Al Arabiya</th><th>BBC</th><th>DW</th><th>France 24</th><th>TRT</th></tr></thead>
+<tbody>
+<tr><td>H1, English minus Arabic</td><td>+17.3</td><td>+22.6</td><td>+26.9</td><td>+12.9</td><td>+7.7</td><td>+19.6</td></tr>
+<tr><td>H2, Arabic minus English</td><td>+8.0</td><td>+14.4</td><td>+8.4</td><td>+16.0</td><td>+11.1</td><td>+13.6</td></tr>
+</tbody>
+</table>
+<figure>
+<img src="fig/fig3_institutions.png" alt="Bar charts of the H1 and H2 differences for each of six organisations">
+<figcaption><span class="fn">Figure 3.</span> H1 and H2 differences within each organisation, original analysis. Every organisation shows the expected direction on both measures.</figcaption>
+</figure>
+<p>These differences describe what each language community wrote, not why. They are consistent with several explanations that this design cannot separate. The first is who comments in English on these channels, which for the regionally based organisations plausibly includes many viewers outside Europe and North America who follow the region through Israel, the United States and Palestine. The second is proximity, because Arabic-language commenters, Syrians among them, are more likely to have family, property or history in the story, and attention to domestic affairs is a familiar effect of proximity rather than a cultural trait. The third is ownership, since Al Jazeera, TRT and Al Arabiya are linked to states that are themselves actors in Syria. The fourth is moderation, as channels may hold or filter comments differently by language, and videos with comments disabled drop out without trace. The pattern holds in the European public broadcasters (BBC, DW, France 24) as well as in the regional ones (Table 5), which argues against ownership as the whole story.</p>
+
+<h3>7.2 Robustness</h3>
+<p>Six pre-registered variants re-run the whole analysis: counting only the first topic of each comment, dropping videos of 60 seconds or less, dropping flagged accounts, capping each account at two comments per video, using a stricter minimum of 50 comments per video, and restricting H3a to specific comments. H1 and H2 meet the decision rule in all six variants, and the matched pairs support them in every variant except H2 under the 50-comment minimum (+4.8 points, with one Al Arabiya pair left). When short videos are dropped, Al Arabiya's H1 difference is zero, because only one of its English videos remains, and it is counted in the expected direction by the script's rule (Appendix B). H3a meets the rule in the main analysis but not when short videos are dropped (+3.9). Restricted to specific comments it holds in the original analysis (+5.1) but not after re-weighting (+4.7), a pattern which the pre-registered rule labels as an agenda effect. Here the re-weighted value falls just below the threshold and the interval is unchanged in sign, so it reads better as a threshold effect, but the rule is reported as written. Under the 50-comment minimum only three channels remain. H3a is therefore reported as confirmed under the pre-registered rule but fragile. The full table is in Appendix B.</p>
+
+<h3>7.3 Correcting for classification error</h3>
+<p>A classifier that is more generous with a topic in one language can create or hide a difference between languages. Two kinds of correction were applied. The first, Rogan-Gladen, converts an observed share into a true share using the model's sensitivity and specificity measured on the gold standard. The second uses the model's positive and negative predictive values, the share of its positive and of its negative predictions that a human coder agrees with, measured on a separate validation sample.</p>
+<p><em>H2, correction declared before the confirmatory run.</em> On 14 December, before the run, I declared that H2 would be corrected for classification error. The planned correction, Rogan-Gladen on the 250-comment gold test split, was too imprecise to use (+12.4 points, interval −10.0 to 41.5, and +13.5, −5.4 to 36.7, on all 400 gold comments). After seeing this, I designed a dedicated validation sample and fixed its analysis before coding it. I coded 400 further fall-month comments that the model had typed as specific, stratified by language and by the model's H2 prediction (100 per stratum, seed 20261217, excluding all earlier samples), blind to the model's output. The predictive values (Arabic 0.79 and 0.66, English 0.82 and 0.80) give a corrected H2 difference of +14.3 points (5.4 to 23.0), +12.5 (3.6 to 21.9) after re-weighting, in six of six organisations. Excluding the 46 comments marked as uncertain gives +17.1 and +15.1. Most of the corrected difference comes from one source, which is that the model misses domestic references more often in Arabic (negative predictive value 0.66 against 0.80). Because the same correction is added to every organisation, six of six after correction adds little beyond the main result, and the gap in negative predictive values rests on 200 comments coded by one person, who also wrote the hypotheses. A second coder on those 200 comments is the most useful next check.</p>
+<p><em>H1, checks added after the confirmatory run.</em> While writing this report I noticed the H1 gap of 0.12 on the full-run codes (Section 5.2). The checks below were not pre-registered and are reported as sensitivity analyses. They disagree on size. The two validation sources differ on how often the model wrongly assigns external actors to English comments, with a specificity of 0.77 in the gold test split (35 negative comments) against about 0.94 implied by the validation sample re-weighted to the population. With gold-standard error rates, Rogan-Gladen gives +5.0 points (−13.8 to 18.8) on the test split and −1.7 (−17.7 to 11.6, two of six organisations) on all 400 gold comments. With validation-sample predictive values (Arabic 0.96 and 0.90, English 0.95 and 0.81) the corrected difference is +19.0 (12.2 to 25.7), +16.1 (9.7 to 23.4) after re-weighting, with corrected levels of about 38% in Arabic and 57% in English. In that sample the weights are known design weights, from a sample that was stratified on the H2 prediction rather than the H1 one. Two reasons for the disagreement are likely. The validation sample has a single coder, who may apply the rule against passing mentions differently from the adjudicated pair, and the gold error rates pool both periods while the estimate concerns the fall month. On fall-month gold comments only, the English specificity is 0.86, although on just 21 negative comments.</p>
+<p>A model-free check points the same way as the uncorrected result. In the human codes of the gold sample itself, within the two organisations with comments in both languages in the fall month, the H1 gap is +27 points at Al Jazeera (29 Arabic and 39 English specific comments) and +36 at BBC (9 and 15), and the H2 gap is +8 and +9. These samples are small and confirm direction only.</p>
+<p>Both corrections assume that, within a language, the predictive values or error rates measured in the samples carry over to every channel and video topic. That assumption was not tested, and predictive values in particular change with prevalence, which varies widely between channels. The corrections also address topic errors among comments the model typed as specific, not errors in the type itself. In short, for H2 both sources agree that classification error does not produce the difference. For H1 the direction is supported by every human-coded check, but its size after correction depends on which validation source is used, and this post hoc check cannot settle it.</p>
+
+<h3>7.4 H3a and H3b: the anniversary</h3>
+<p>Among Arabic-language commenters, joy and relief fell from 11.3% of comments with a tone in the fall month to 6.5% in the anniversary month. These pooled shares cover all Arabic channels, while the confirmatory estimate of +6.2 points averages videos and the five qualifying channels with equal weight, so the two numbers differ. The result meets the rule in the main analysis but depends on which videos are included, and it may reflect a change in who comments rather than a change of mood. Accounts that commented in both periods kept their share of joy almost unchanged (Section 8.5), and comparing the week of the fall with the anniversary week after standardising video topics shrinks the drop in joy to −2.0 points (−6.3 to 2.2). Security and economic concerns moved in the expected direction in all five channels but by about three points, under the five-point threshold, so H3b is not confirmed. Because random classification error shrinks observed differences, this is not evidence that concern did not rise. Anger and blame were the most common tone in Arabic in both periods (47.5% and 52.2%).</p>
+<div class="box">
+<h4>Context, not explanation: selected events between the two periods</h4>
+<ul>
+<li>December 2024: Israeli forces moved into the buffer zone in the Golan Heights.</li>
+<li>March 2025: mass killings in the coastal region.</li>
+<li>May 2025: the United States announced that sanctions on Syria would be lifted.</li>
+<li>July 2025: deadly clashes in Suwayda.</li>
+</ul>
+<p class="small">The planned event timeline was not built (Section 9). These events are listed for orientation only, and no change in the data is attributed to any of them.</p>
+</div>
+
+<h2>8. Descriptive and exploratory findings</h2>
+<p class="note">These findings are not tests of hypotheses. Each one is reported with its design and its limits, and none is called confirmed.</p>
+<h3>8.1 The channels left Syria (descriptive)</h3>
+<p>Between the two periods, the number of videos matching the strict Syria keyword rule fell from 2,120 to 957 on the Arabic channels (−55%) and from 1,028 to 85 on the English channels (−92%). These 4,190 videos are the part of the 4,740 candidates that meet the strict rule, and the other 550 entered the candidate pool through looser matches. For the seven channels whose complete uploads list reaches December 2024, the share of all uploads devoted to Syria can be measured directly (Figure 4). Two years on, DW News devoted 0.3% of its uploads to Syria, down from 27.9% in the fall month, and DW Arabic fell from 60.6% to 8.3%. For the other seven, YouTube's uploads list stops at roughly the most recent 20,000 videos, which for very prolific channels such as Al Jazeera Arabic (about 9,900 uploads in the anniversary month alone) does not reach back to 2024. This finding is about what the channels published, not about their audiences, and it does not depend on any classifier.</p>
+<figure>
+<img src="fig/fig4_coverage.png" alt="Dumbbell chart of the share of uploads about Syria for seven channels in each period">
+<figcaption><span class="fn">Figure 4.</span> Syria-related videos as a share of all uploads in each month, for the seven channels whose uploads list reaches December 2024.</figcaption>
+</figure>
+<h3>8.2 What each audience talked about (descriptive)</h3>
+<figure>
+<img src="fig/fig5_topics.png" alt="Paired bar chart of topic shares in Arabic and English, fall month">
+<figcaption><span class="fn">Figure 5.</span> Share of specific comments (comments that discuss a subject) mentioning each topic in the fall month, channel-weighted, sorted by the difference between English and Arabic. These are observed model codes, not corrected for classification error.</figcaption>
+</figure>
+<p>Assad and his fall led in Arabic (28.8%) and Israel led in English (24.7%). The largest gaps after those were the United States (13.1% in English against 5.8% in Arabic), crimes of the former regime (10.7% in Arabic against 4.9% in English) and domestic security (8.3% in Arabic against 1.2% in English). Israel ranks first among external actors in every language and period. In Arabic, Turkey dropped from second to sixth among external actors between the two periods. Two groupings cannot be read from these codes. Kurdish actors and the SDF are spread across several codes (communities, the government, security and Turkey), so the north-east question cannot be reported on its own. Other states, Arab states and the UN share one code (F7), whose Arabic share doubled from 5.4% to 10.8% between the periods without the data showing which of them drove the rise.</p>
+<h3>8.3 The magnet and the open door (exploratory, fixed in advance)</h3>
+<p>On videos whose primary topic is Israel, 76% of specific Arabic comments and 79% of English ones mention Israel. On videos about Syria's internal security, only 25% of Arabic comments and 9% of English comments mention security. The rest move mainly to the new government and the Assad era, and in English also to Israel and Turkey (Figure 6). In other words, a video about Israel holds its commenters on Israel like a magnet, while a video about security works like an open door through which commenters leave for other subjects. Part of this pattern is measurement: Israel is named explicitly and is easy for the model to detect, while security is a broader concept.</p>
+<figure>
+<img src="fig/fig6_agenda.png" alt="Dot chart of the share of comments that stay on the video's own topic, by language">
+<figcaption><span class="fn">Figure 6.</span> Share of specific comments that mention the video's own primary topic, fall month, videos weighted equally.</figcaption>
+</figure>
+<h3>8.4 The loud voice and the applauded voice (exploratory, fixed in advance)</h3>
+<p>Across all comments in each language and period, I compared each category's share of likes with its share of comments. Likes are highly concentrated, and 68.9% of Arabic and 57.8% of English comments in the fall month have none. In Arabic in the fall month, praise (index 2.27), hope (1.86), comments about the commenter's own country (1.66) and sadness (1.53) received more than their share of likes, while anger (0.64) and mentions of Israel (0.43) received less. The pattern holds when the first 10% of comments on each video, which collect likes simply by being early, are excluded. Likes are not a measure of public approval. YouTube's default "Top comments" order shows already liked comments first, which feeds them more likes, and who gives a like is unknown.</p>
+<h3>8.5 The same people two years later (exploratory, fixed in advance)</h3>
+<p>1,836 hashed accounts commented in Arabic in both periods (9,959 comments). Of these, 1,719 gave at least one comment with a tone in each period and enter the tone comparison, and 1,437 gave at least one specific comment in each period and enter the topic comparison. Their share of joyful comments barely moved (9.7% to 10.0%, change +0.3, interval −1.4 to 1.9), while among all other commenters it fell from 11.4% to 6.3%. Their hope fell (6.8% to 4.0%) and their mentions of the economy rose (1.8% to 4.9%). This raises a question the data cannot settle: did people change, or did the people who comment change?</p>
+
+<h2>9. Limitations</h2>
+<ul>
+<li><em>Commenters are not the public.</em> YouTube commenters are self-selected, and their geography, nationality and age are unknown. Language is not nationality, and the language differences have several possible explanations that this design cannot separate (Section 7.1).</li>
+<li><em>Moderation and disabled comments.</em> Channels may hold, filter or disable comments differently by language. Comments removed before collection and videos with comments disabled are invisible to this study.</li>
+<li><em>Automated coding.</em> The AI model agrees with humans moderately to well on the hypothesis variables (κ around 0.6 to 0.8) and poorly on tone and comment type, and 14% of comments received a different topic set when classified a second time. The main confidence intervals do not include classification error. The corrections in Section 7.3 address the two language comparisons, not every descriptive number, and for H1 they disagree on size.</li>
+<li><em>One runnable model.</em> The pre-registered model comparison could not be carried out on free hardware. A different model could produce different levels, although the human-coded checks support the direction of H1 and H2.</li>
+<li><em>Deletion asymmetry.</em> Comments from 2024 had two years in which to be deleted by users or by YouTube, while comments from 2026 did not. This affects comparisons between periods (H3a, H3b), not those between languages within the fall month.</li>
+<li><em>Thin English coverage at the anniversary.</em> One English channel reaches the five-video threshold in the anniversary month, so no language comparison is possible at the anniversary. This scarcity is itself a finding about coverage (Section 8.1).</li>
+<li><em>Video topics coded by a language model.</em> Re-weighting relies on video topics coded by a language model, validated at κ = 0.878 on 100 videos but not checked by a second human.</li>
+<li><em>Single coder for the validation sample.</em> The H1 and H2 corrections from the validation sample rely on one coder, who also wrote the hypotheses. The validation sample was designed after the planned H2 correction proved too imprecise, and the H1 checks were decided after the confirmatory run.</li>
+<li><em>Codebook groupings.</em> Kurdish actors and the SDF are not a separate code, F7 combines Arab and other states with the UN, and Gaza is coded as "other" unless a comment links it to Syria. These choices limit what can be said about the north-east, about which states drew attention, and about the Gaza frame around Israel in December 2024.</li>
+<li><em>Pre-registered checks not run.</em> For lack of time, the following were dropped and are listed rather than hidden: robustness runs on partially relevant videos, on a 10-comment threshold and on a four-day window (which would have required classifying about 50,600 more comments), the original keyword rule as a robustness check, an event timeline, and a re-collection to measure recent deletion in the anniversary month.</li>
+</ul>
+
+<h2>10. Ethics, privacy and reproducibility</h2>
+<p>Only public comments were collected, through YouTube's official API and within its terms. Commenter names were never stored, account identifiers were replaced by one-way hashes, and every published number is an aggregate. No published cell describes fewer than ten people, and no comment is quoted. As the YouTube API policies require, the text of all comments and every copy of it are deleted within 30 days of collection, before 8 January 2027. What remains is a text-free archive of codes, timestamps, likes and hashed identifiers, from which every number in this report can be recomputed. The analysis scripts read this archive automatically once the texts are gone, and the confirmatory script was re-run on it and returned identical results.</p>
+<p>Every random step uses a fixed seed (gold split 20261212, classification order 20261213, analysis 20261216, validation sample 20261217). The code, the codebook, the prompts, the video relevance and topic judgments, the aggregate outputs and this report are published together in a public repository. Appendix D maps every table and figure to the script that produced it.</p>
+
+<h2>11. Contributions</h2>
+<p>Ahmad Afles designed the study, wrote the hypotheses and decision rules, coded the reference samples (video relevance, gold standard as one of two coders, validation sample, video topics, matched-pair review), made every design decision and amendment, and is responsible for the interpretation. A second coder, working independently, coded the gold standard. Comment classification was done by the open-weight model Qwen3.5-9B, and video relevance and video topics by a second language model, each validated against the author's hand coding before use. No AI system coded the gold standard or the validation sample. The project received no funding and has no institutional affiliation.</p>
+
+<h2>12. References</h2>
+<div class="refs">
+<p>Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I. and Zrnic, T. (2023). Prediction-powered inference. <em>Science</em>, 382(6671), 669–674.</p>
+<p>Cohen, J. (1960). A coefficient of agreement for nominal scales. <em>Educational and Psychological Measurement</em>, 20(1), 37–46.</p>
+<p>Egami, N., Hinck, M., Stewart, B. M. and Wei, H. (2023). Using imperfect surrogates for downstream inference: design-based supervised learning for social science applications of large language models. <em>Advances in Neural Information Processing Systems</em> 36.</p>
+<p>Fong, C. and Tyler, M. (2021). Machine learning predictions as regression covariates. <em>Political Analysis</em>, 29(4), 467–484.</p>
+<p>Gilardi, F., Alizadeh, M. and Kubli, M. (2023). ChatGPT outperforms crowd workers for text-annotation tasks. <em>Proceedings of the National Academy of Sciences</em>, 120(30), e2305016120.</p>
+<p>Knox, D., Lucas, C. and Cho, W. K. T. (2022). Testing causal theories with learned proxies. <em>Annual Review of Political Science</em>, 25, 419–441.</p>
+<p>Kuhn, H. W. (1955). The Hungarian method for the assignment problem. <em>Naval Research Logistics Quarterly</em>, 2(1–2), 83–97.</p>
+<p>Pangakis, N., Wolken, S. and Fasching, N. (2023). Automated annotation with generative AI requires validation. arXiv:2306.00176.</p>
+<p>Rogan, W. J. and Gladen, B. (1978). Estimating prevalence from the results of a screening test. <em>American Journal of Epidemiology</em>, 107(1), 71–76.</p>
+<p>TeBlunthuis, N., Hase, V. and Chan, C.-H. (2024). Misclassification in automated content analysis causes bias in regression. Can we fix it? Yes we can! <em>Communication Methods and Measures</em>, 18(3), 278–299.</p>
+<p>Ziems, C., Held, W., Shaikh, O., Chen, J., Zhang, Z. and Yang, D. (2024). Can large language models transform computational social science? <em>Computational Linguistics</em>, 50(1), 237–291.</p>
+</div>
+<p class="small">This study does not apply design-based supervised learning or prediction-powered inference, which would combine model and validation uncertainty in one interval. They are listed as the natural next step for the correction in Section 7.3.</p>
+
+<h2 class="first-appendix">Appendix A. Codebook summary (version 3)</h2>
+<table class="compact">
+<thead><tr><th>Code</th><th>Category</th><th>Code</th><th>Category</th></tr></thead>
+<tbody>
+<tr><td>S</td><td>Specific: names or clearly refers to a subject</td><td>E</td><td>Emotional reaction only, no identifiable subject</td></tr>
+<tr><td>U</td><td>Unrelated to the video or to Syria</td><td>L</td><td>Another language (excluded)</td></tr>
+<tr><td>F1</td><td>Israel</td><td>D1</td><td>Sects and communities</td></tr>
+<tr><td>F2</td><td>Russia</td><td>D2</td><td>The new government and its performance</td></tr>
+<tr><td>F3</td><td>Iran and its allies</td><td>D3</td><td>Crimes of the former regime, prisons, justice</td></tr>
+<tr><td>F4</td><td>Turkey</td><td>D4</td><td>Domestic security</td></tr>
+<tr><td>F5</td><td>United States</td><td>D5</td><td>Economy and living conditions</td></tr>
+<tr><td>F6</td><td>The West and Europe</td><td>D6</td><td>Refugees and return</td></tr>
+<tr><td>F7</td><td>Other states, Arab states and the UN</td><td>D7</td><td>Islamists and jihadists</td></tr>
+<tr><td>G1</td><td>Assad and the fall</td><td>G2</td><td>The commenter's own country</td></tr>
+<tr><td>G3</td><td>The media and the channel</td><td>G4</td><td>Other</td></tr>
+<tr><td>T1</td><td>Joy and relief</td><td>T2</td><td>Hope</td></tr>
+<tr><td>T3</td><td>Fear and pessimism</td><td>T4</td><td>Anger and blame</td></tr>
+<tr><td>T5</td><td>Sarcasm</td><td>T6</td><td>Neutral</td></tr>
+<tr><td>T7</td><td>Mixed</td><td>T8</td><td>Sadness and sympathy</td></tr>
+<tr><td>T9</td><td>Support and praise</td><td></td><td></td></tr>
+</tbody>
+</table>
+<p class="small">"Other" (G4) was monitored as an alarm for missing categories, with a threshold of 10% of specific comments. It stayed between 2.3% and 5.0% in every cell.</p>
+
+<h2 class="appendix">Appendix B. Robustness table</h2>
+<table class="compact">
+<caption>Differences in percentage points (original / re-weighted). ✓ meets the decision rule in both, ✗ does not. Matched pairs for H1 and H2 in brackets.</caption>
+<thead><tr><th>Variant</th><th>H1</th><th>H2</th><th>H3a</th><th>H3b</th></tr></thead>
+<tbody>
+<tr><td>Main</td><td>17.8 / 14.3 ✓ [13.2]</td><td>11.9 / 8.4 ✓ [7.2]</td><td>6.2 / 5.9 ✓</td><td>2.8 / 3.2 ✗</td></tr>
+<tr><td>First topic only</td><td>18.5 / 14.7 ✓ [13.7]</td><td>11.1 / 7.5 ✓ [5.7]</td><td>6.2 / 5.9 ✓</td><td>2.0 / 2.4 ✗</td></tr>
+<tr><td>No videos ≤ 60 s</td><td>14.0 / 12.0 ✓* [12.0]</td><td>11.2 / 9.6 ✓ [9.0]</td><td>3.9 / 3.4 ✗</td><td>2.9 / 3.1 ✗</td></tr>
+<tr><td>No flagged accounts</td><td>17.6 / 14.1 ✓ [13.0]</td><td>11.8 / 8.3 ✓ [7.1]</td><td>6.3 / 5.9 ✓</td><td>2.9 / 3.2 ✗</td></tr>
+<tr><td>At most 2 comments per account and video</td><td>17.9 / 14.3 ✓ [13.2]</td><td>11.9 / 8.4 ✓ [7.2]</td><td>6.3 / 5.9 ✓</td><td>3.0 / 3.3 ✗</td></tr>
+<tr><td>H3a on specific comments only</td><td colspan="2">unchanged</td><td>5.1 / 4.7 ✗ (rule label: agenda effect)</td><td>unchanged</td></tr>
+<tr><td>At least 50 comments per video</td><td>20.8 / 19.1 ✓ [13.6]</td><td>13.7 / 11.1 ✓ [4.8]</td><td>8.8 / 7.7, 3 units ✗</td><td>1.8 / 1.9 ✗</td></tr>
+</tbody>
+</table>
+<p class="small">* When videos of 60 seconds or less are dropped, Al Arabiya's H1 difference is 0.0 (one English video remains) and is counted in the expected direction by the script. Numbers are shown to one decimal as printed by the scripts, so a value such as 8.25 may appear as 8.2.</p>
+
+<h2 class="appendix">Appendix C. Amendment log</h2>
+<table class="compact">
+<thead><tr><th>Date (2026)</th><th>Change</th><th>Seen at the time</th></tr></thead>
+<tbody>
+<tr><td>9 Dec</td><td>Question, four hypotheses, decision rule, paired channels, periods</td><td>Nothing</td></tr>
+<tr><td>10 Dec</td><td>Relevance defined by main subject, not keywords. H1 and H2 in the fall month only, H3a and H3b in Arabic only</td><td>Video counts</td></tr>
+<tr><td>11 Dec</td><td>Full decision rule: 48-hour window from timestamps, re-weighting by video topic as a second condition. Matched pairs. Exploratory angles fixed. Privacy rule (no cell under ten people)</td><td>Video and comment counts, no comment text</td></tr>
+<tr><td>11 Dec</td><td>Codebook drafts 2 and 3 after the development reading and the pilot</td><td>300 development and 100 pilot comments, no proportions</td></tr>
+<tr><td>12 Dec</td><td>Gold standard, split into development and held-out test. Model shortlist and selection rule</td><td>Gold codes only</td></tr>
+<tr><td>13 Dec</td><td>Gemma 4 dropped as infeasible on free hardware. Language-gap rule limited to variables with ten positives per language</td><td>Development split only</td></tr>
+<tr><td>14 Dec</td><td>H2 to be reported with a misclassification correction (gap 0.12 on the test split)</td><td>Test split, before the confirmatory run</td></tr>
+<tr><td>16 Dec</td><td>Video-topic threshold κ 0.60 fixed before measurement. Skipped checks listed. "Other" topic excluded from pair matching</td><td>Before the confirmatory run</td></tr>
+<tr><td>16 Dec</td><td>Planned H2 correction (Rogan-Gladen) too imprecise. Validation sample of 400 comments designed, with its analysis fixed and blind-tested before coding</td><td>After the confirmatory run and the planned correction</td></tr>
+<tr><td>16 Dec</td><td>H1 misclassification checks added as sensitivity analysis</td><td>After the confirmatory run, labelled post hoc</td></tr>
+<tr><td>16 Dec</td><td>Report revised after an internal methods review covering statistics, automated annotation, regional context and clarity. No analysis changed, all added numbers come from existing outputs</td><td>All results</td></tr>
+</tbody>
+</table>
+
+<h2 class="appendix">Appendix D. Analysis map</h2>
+<table class="compact">
+<thead><tr><th>Output</th><th>Script</th></tr></thead>
+<tbody>
+<tr><td>Video and comment collection, completeness audits</td><td>01_collect.py, 02_window_n.py, 03_supply.py</td></tr>
+<tr><td>Codebook development, pilot, gold standard, adjudication</td><td>04 to 13</td></tr>
+<tr><td>Model inputs, evaluation, full run, merge</td><td>14 to 17, llm/classify.py, llm/run_full.py</td></tr>
+<tr><td>Data-quality flags</td><td>19_flags.py</td></tr>
+<tr><td>Table 4, Table 5, Appendix B, Figures 2 and 3</td><td>20_hypotheses.py</td></tr>
+<tr><td>Video topics and their validation</td><td>21_video_topics.py, 22_video_agreement.py</td></tr>
+<tr><td>Matched pairs</td><td>23_matched_pairs.py</td></tr>
+<tr><td>H2 corrections (Section 7.3)</td><td>24_h2_correction.py, 25_dcheck_sheet.py, 26_h2_dcheck.py</td></tr>
+<tr><td>Section 8, Figures 4, 5 and 6</td><td>27_descriptive.py</td></tr>
+<tr><td>All figures</td><td>28_paper_figures.py</td></tr>
+<tr><td>H1 corrections (Section 7.3)</td><td>29_h1_correction.py, 30_h1_dcheck.py</td></tr>
+</tbody>
+</table>
+
+</body>
+</html>

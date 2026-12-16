@@ -1,0 +1,3 @@
+﻿hyp,pairs,institutions,diff,ci_lo,ci_hi,same_dir,per_institution,supports
+H1,308,6,0.1101,0.0773,0.1431,6/6,AJ +0.050 (n=151); ARB +0.181 (n=13); BBC +0.089 (n=22); DW +0.150 (n=30); F24 +0.131 (n=25); TRT +0.060 (n=67),yes
+H2,308,6,0.0701,0.033,0.1055,6/6,AJ +0.056 (n=151); ARB +0.069 (n=13); BBC +0.029 (n=22); DW +0.108 (n=30); F24 +0.050 (n=25); TRT +0.109 (n=67),yes
