@@ -11,7 +11,7 @@
 <p class="kicker">Methods and results report · Version 1.1 · December 2026</p>
 <h1>Near and Far: How Arabic- and English-Language Commenters Discussed Syria After Assad</h1>
 <p class="subtitle">A pre-registered computational analysis of 345,372 YouTube comments on the Arabic and English channels of seven international broadcasters, at the fall of Assad and two years later</p>
-<p class="author">Ahmad Afles<br><span>Independent researcher, Doha · <a href="https://ahmadafles.netlify.app">ahmadafles.netlify.app</a></span></p>
+<p class="author">Ahmad Afles<br><span>Independent researcher, Doha · <a href="https://ahmadafles.netlify.app">ahmadafles.netlify.app</a> · Code and data: <a href="https://github.com/ahmadafles/near-and-far-syria">github.com/ahmadafles/near-and-far-syria</a></span></p>
 </header>
 
 <section class="abstract">
@@ -282,7 +282,7 @@
 
 <h2>10. Ethics, privacy and reproducibility</h2>
 <p>Only public comments were collected, through YouTube's official API and within its terms. Commenter names were never stored, account identifiers were replaced by one-way hashes, and every published number is an aggregate. No published cell describes fewer than ten people, and no comment is quoted. As the YouTube API policies require, the text of all comments and every copy of it are deleted within 30 days of collection, before 8 January 2027. What remains is a text-free archive of codes, timestamps, likes and hashed identifiers, from which every number in this report can be recomputed. The analysis scripts read this archive automatically once the texts are gone, and the confirmatory script was re-run on it and returned identical results.</p>
-<p>Every random step uses a fixed seed (gold split 20261212, classification order 20261213, analysis 20261216, validation sample 20261217). The code, the codebook, the prompts, the video relevance and topic judgments, the aggregate outputs and this report are published together in a public repository. Appendix D maps every table and figure to the script that produced it.</p>
+<p>Every random step uses a fixed seed (gold split 20261212, classification order 20261213, analysis 20261216, validation sample 20261217). The code, the codebook, the prompts, the video relevance and topic judgments, the aggregate outputs and this report are published together in a public repository, <a href="https://github.com/ahmadafles/near-and-far-syria">github.com/ahmadafles/near-and-far-syria</a>. Appendix D maps every table and figure to the script that produced it.</p>
 
 <h2>11. Contributions</h2>
 <p>Ahmad Afles designed the study, wrote the hypotheses and decision rules, coded the reference samples (video relevance, gold standard as one of two coders, validation sample, video topics, matched-pair review), made every design decision and amendment, and is responsible for the interpretation. A second coder, working independently, coded the gold standard. Comment classification was done by the open-weight model Qwen3.5-9B, and video relevance and video topics by a second language model, each validated against the author's hand coding before use. No AI system coded the gold standard or the validation sample. The project received no funding and has no institutional affiliation.</p>
